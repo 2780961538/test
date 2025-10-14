@@ -5,14 +5,13 @@ import logging
 from .config import settings
 from .utils import encode
 
-
 class LogService:
     """日志服务类，提供日志初始化和各类日志输出方法"""
 
     @staticmethod
     def init_logger():
         """初始化日志：同时输出到控制台和文件（持久化）"""
-        logger = logging.getLogger("image_api")
+        logger = logging.getLogger("media_api")
         logger.setLevel(logging.INFO)
         logger.propagate = False  # 避免重复输出
 
@@ -66,9 +65,8 @@ class LogService:
         """输出调试级日志"""
         LogService.logger.debug(message)
 
-
 class ModelService:
-    """调用SiliconFlow API的模型服务类"""
+    """调用SiliconFlow API的模型服务类，支持图像和音频处理"""
 
     def __init__(self):
         """初始化模型服务，设置API地址和请求头"""
@@ -79,19 +77,28 @@ class ModelService:
         }
         # 验证API Token
         self.has_valid_token = bool(settings.api_token and settings.api_token.strip())
+        # 支持的媒体类型和对应的MIME类型
+        self.supported_media = {
+            '.jpg': 'image/jpeg',
+            '.jpeg': 'image/jpeg',
+            '.png': 'image/png',
+            '.mp3': 'audio/mpeg',
+            '.wav': 'audio/wav'
+        }
 
-    def process_image(self, image_path: Path, chat_history: list[dict]) -> dict:
+    def process_image(self, media_path: Path, chat_history: list[dict]) -> dict:
         """
-        处理图片并返回模型描述结果
+        处理图片或音频并返回模型描述结果
 
         Args:
-            image_path: 图片本地路径
+            media_path: 图片或音频本地路径
             chat_history: 聊天历史记录
 
         Returns:
-            包含图片描述结果的字典
+            包含媒体描述结果的字典
         """
-        LogService.info(f"开始调用模型：路径={image_path.name} | 模型={settings.vision_model}")
+        media_type = 'image' if media_path.suffix.lower() in ['.jpg', '.jpeg', '.png'] else 'audio'
+        LogService.info(f"开始调用模型：路径={media_path.name} | 模型={settings.vision_model} | 类型={media_type}")
 
         # 验证API令牌
         if not self.has_valid_token:
@@ -101,27 +108,49 @@ class ModelService:
                 "model_used": settings.vision_model
             }
 
-        # 验证图片存在性
-        image_exists = image_path.exists()
-        if not image_exists:
+        # 验证文件存在性
+        if not media_path.exists():
             return {
-                "converted_text": f"图片文件不存在：{image_path}",
+                "converted_text": f"{media_type.capitalize()}文件不存在：{media_path}",
                 "token_consumed": 0,
                 "model_used": settings.vision_model
             }
 
-        # 验证图片大小
-        image_size = image_path.stat().st_size
-        size_exceeds_limit = image_size > settings.max_image_size
+        # 验证文件大小
+        media_size = media_path.stat().st_size
+        size_exceeds_limit = media_size > settings.max_image_size
         if size_exceeds_limit:
             return {
-                "converted_text": f"图片过大（{image_size / 1024 / 1024:.1f}MB），最大支持{settings.max_image_size / 1024 / 1024:.1f}MB",
+                "converted_text": f"{media_type.capitalize()}文件过大（{media_size / 1024 / 1024:.1f}MB），最大支持{settings.max_image_size / 1024 / 1024:.1f}MB",
+                "token_consumed": 0,
+                "model_used": settings.vision_model
+            }
+
+        # 验证文件扩展名
+        if media_path.suffix.lower() not in self.supported_media:
+            return {
+                "converted_text": f"不支持的{media_type}格式：{media_path.suffix}",
                 "token_consumed": 0,
                 "model_used": settings.vision_model
             }
 
         # Base64编码
-        image_base64 = encode(image_path)
+        media_base64 = encode(media_path)
+
+        # 构建请求内容
+        content = []
+        if media_type == 'image':
+            content.append({
+                "type": "image_url",
+                "image_url": {"url": f"data:{self.supported_media[media_path.suffix.lower()]};base64,{media_base64}"}
+            })
+            content.append({"type": "text", "text": "详细描述图片内容（主体、颜色、背景、场景），用中文完整回答"})
+        else:  # audio
+            content.append({
+                "type": "audio_url",
+                "audio_url": {"url": f"data:{self.supported_media[media_path.suffix.lower()]};base64,{media_base64}"}
+            })
+            content.append({"type": "text", "text": "识别语音内容，完整的输出语音内容，不需要其他的输出"})
 
         # 构建请求
         payload = {
@@ -129,10 +158,7 @@ class ModelService:
             "messages": [
                 {
                     "role": "user",
-                    "content": [
-                        {"type": "text", "text": "详细描述图片内容（主体、颜色、背景、场景），用中文完整回答"},
-                        {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{image_base64}"}}
-                    ]
+                    "content": content
                 }
             ],
             "max_tokens": 1000
@@ -147,8 +173,7 @@ class ModelService:
         )
 
         # 处理响应
-        response_ok = response.ok
-        if response_ok:
+        if response.ok:
             result = response.json()
             converted_text = result["choices"][0]["message"]["content"].strip()
             token_consumed = result.get("usage", {}).get("total_tokens", 0)
@@ -168,7 +193,6 @@ class ModelService:
                 "model_used": settings.vision_model
             }
 
-
 # 服务测试入口
 if __name__ == "__main__":
     print("=" * 50)
@@ -178,16 +202,15 @@ if __name__ == "__main__":
 
     if settings.api_token:
         model_service = ModelService()
-        test_image = settings.default_test_image_path
+        test_media = settings.default_test_image_path
 
-        image_exists = test_image.exists()
-        if image_exists:
-            print(f"调用模型处理图片：{test_image.name}")
-            result = model_service.process_image(test_image, [])
+        if test_media.exists():
+            print(f"调用模型处理媒体：{test_media.name}")
+            result = model_service.process_image(test_media, [])
             print(f"✅ 模型调用成功！")
             print(f"Token消耗：{result['token_consumed']}")
             print(f"真实描述：\n{result['converted_text'][:200]}...")
         else:
-            print(f"⚠️ 测试图片不存在：{test_image}")
+            print(f"⚠️ 测试媒体文件不存在：{test_media}")
     else:
         print("⚠️ 未配置API_TOKEN，无法测试模型")

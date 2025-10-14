@@ -18,13 +18,13 @@ celery_app = Celery(
 celery_app.conf.result_expires = 3600  # 单位：秒
 
 
-@celery_app.task(bind=True, max_retries=3)  # 绑定任务+失败自动重试3次
+@celery_app.task(bind=True, max_retries=3)
 def process_image_task(self, file_id: str, user_id: str):
     """异步任务：处理图片并更新数据库（修复路径查找问题）"""
     LogService.info(f"开始执行异步任务：task_id={self.request.id}，file_id={file_id}")
 
     try:
-        # 1. 从数据库获取图片本地路径（优先使用存储的路径，避免拼接错误）
+        # 1. 从数据库获取图片本地路径
         db = Database()
         image_info = db.get_image(file_id)
         db.close()
@@ -32,18 +32,19 @@ def process_image_task(self, file_id: str, user_id: str):
         if not image_info:
             error_msg = f"图片记录不存在（file_id={file_id}）"
             LogService.error(error_msg)
-            return {"error": error_msg, "file_id": file_id, "user_id": user_id}
+            return {"code": 404, "message": error_msg, "data": None, "file_id": file_id, "user_id": user_id}
 
         # 2. 验证本地路径存在性
-        local_path = Path(image_info.get("local_path"))
+        local_path = Path(image_info.get("local_path")).absolute()
+        LogService.info(f"数据库返回的路径：{image_info.get('local_path')}")
+        LogService.info(f"上传目录：{settings.upload_dir}")
         if not local_path or not local_path.exists():
             error_msg = f"图片文件不存在（file_id={file_id}，路径：{local_path}）"
-            # 额外打印目录下的文件列表，便于排查
             if settings.upload_dir.exists():
                 existing_files = [f.name for f in settings.upload_dir.glob("*")]
                 LogService.error(f"目录下的文件：{existing_files}")
             LogService.error(error_msg)
-            return {"error": error_msg, "file_id": file_id, "user_id": user_id}
+            return {"code": 404, "message": error_msg, "data": None, "file_id": file_id, "user_id": user_id}
 
         LogService.info(f"找到图片文件：路径={local_path} | file_id={file_id}")
 
@@ -68,11 +69,11 @@ def process_image_task(self, file_id: str, user_id: str):
         db.update_image_processing_result(file_id, processing_result)
         db.close()
 
-        # 6. 返回处理结果（将存入 Redis，供查询接口读取）
+        # 6. 返回处理结果
         LogService.info(f"异步任务执行成功：task_id={self.request.id}，file_id={file_id}")
-        return processing_result
 
+        return {"code": 200, "message": "图片异步处理成功", "data": processing_result}
     except Exception as e:
-        LogService.error(f"异步任务执行异常：{str(e)}")
-        self.retry(exc=e, countdown=5)  # 5秒后重试
-        return {"error": f"任务执行异常：{str(e)}", "file_id": file_id, "user_id": user_id}
+        error_msg = f"异步任务执行失败：task_id={self.request.id}，file_id={file_id} | 错误信息={str(e)}"
+        LogService.error(error_msg)
+        return {"code": 500, "message": error_msg, "data": None, "file_id": file_id, "user_id": user_id}

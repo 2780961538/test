@@ -51,3 +51,39 @@
 2025-10-14 13:35:32,725 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
 2025-10-14 13:35:32,725 - image_api - INFO - services:52 - 异步任务执行成功：task_id=364f2adb-ac2a-46d2-99f8-ace3969b5afc，file_id=img_0cb79911bcb5
 2025-10-14 13:35:38,429 - image_api - INFO - services:52 - 任务查询成功（已完成）：task_id=364f2adb-ac2a-46d2-99f8-ace3969b5afc | file_id=img_0cb79911bcb5
+2025-10-14 13:49:23,580 - media_api - INFO - services:51 - ✅ 服务启动成功！地址：http://0.0.0.0:8000
+2025-10-14 13:49:35,038 - media_api - INFO - services:51 - 图片保存成功：file_id=img_cae2c2037083 | 本地路径=D:\projects\module-10-image-port\uploads\img_cae2c2037083.jpg | 访问URL=http://0.0.0.0:8000/static/images/img_cae2c2037083.jpg
+2025-10-14 13:49:35,988 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 13:49:35,993 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 13:49:48,080 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 13:49:48,086 - media_api - INFO - services:51 - 查询成功：file_id=img_cae2c2037083
+2025-10-14 13:49:48,089 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 13:49:48,199 - media_api - INFO - services:51 - 异步任务提交成功：task_id=4e94ee79-4f35-4368-887c-677ad5d8e2fb | file_id=img_cae2c2037083
+2025-10-14 13:49:48,201 - image_api - INFO - services:52 - 开始执行异步任务：task_id=4e94ee79-4f35-4368-887c-677ad5d8e2fb，file_id=img_cae2c2037083
+2025-10-14 13:49:48,204 - image_api - INFO - services:52 - 开始调用模型：路径=img_cae2c2037083.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-14 13:49:55,323 - image_api - INFO - services:52 - 模型调用成功：Token消耗=3145 | 描述长度=651字
+2025-10-14 13:49:56,221 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-14 13:49:56,227 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-14 13:49:56,228 - image_api - INFO - services:52 - 异步任务执行成功：task_id=4e94ee79-4f35-4368-887c-677ad5d8e2fb，file_id=img_cae2c2037083
+2025-10-14 13:49:58,785 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=4e94ee79-4f35-4368-887c-677ad5d8e2fb | file_id=img_cae2c2037083
+2025-10-14 13:51:50,336 - media_api - INFO - services:51 - ✅ 服务启动成功！地址：http://0.0.0.0:8000
+2025-10-14 13:51:55,694 - media_api - INFO - services:51 - 图片保存成功：file_id=img_06433e17a51f | 本地路径=D:\projects\module-10-image-port\uploads\img_06433e17a51f.wav | 访问URL=http://0.0.0.0:8000/static/images/img_06433e17a51f.wav
+2025-10-14 13:51:56,584 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 13:51:56,588 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 13:52:05,164 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 13:52:05,171 - media_api - INFO - services:51 - 查询成功：file_id=img_06433e17a51f
+2025-10-14 13:52:05,174 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 13:52:05,313 - media_api - INFO - services:51 - 异步任务提交成功：task_id=9a0631d5-4c0f-42ee-ad9d-aafd4b839a3e | file_id=img_06433e17a51f
+2025-10-14 13:52:13,341 - media_api - ERROR - services:56 - 任务查询成功（已失败）：task_id=9a0631d5-4c0f-42ee-ad9d-aafd4b839a3e | 错误信息='app.tasks.process_image_task'...
+2025-10-14 13:52:15,373 - media_api - ERROR - services:56 - 任务查询成功（已失败）：task_id=9a0631d5-4c0f-42ee-ad9d-aafd4b839a3e | 错误信息='app.tasks.process_image_task'...
+2025-10-14 13:52:16,282 - media_api - ERROR - services:56 - 任务查询成功（已失败）：task_id=9a0631d5-4c0f-42ee-ad9d-aafd4b839a3e | 错误信息='app.tasks.process_image_task'...
+2025-10-14 13:52:22,073 - media_api - ERROR - services:56 - 任务查询成功（已失败）：task_id=9a0631d5-4c0f-42ee-ad9d-aafd4b839a3e | 错误信息='app.tasks.process_image_task'...
+2025-10-14 13:53:52,439 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 13:53:52,446 - media_api - INFO - services:51 - 查询成功：file_id=img_06433e17a51f
+2025-10-14 13:53:52,449 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 13:53:52,449 - media_api - INFO - services:51 - 开始同步处理图片：file_id=img_06433e17a51f | 本地路径=D:\projects\module-10-image-port\uploads\img_06433e17a51f.wav
+2025-10-14 13:53:52,449 - media_api - INFO - services:51 - 开始调用模型：路径=img_06433e17a51f.wav | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=audio
+2025-10-14 13:53:56,875 - media_api - INFO - services:51 - 模型调用成功：Token消耗=591 | 描述长度=424字
+2025-10-14 13:53:56,876 - media_api - INFO - services:51 - 同步处理完成：file_id=img_06433e17a51f | Token消耗=591
+2025-10-14 13:53:57,803 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 13:53:57,808 - media_api - INFO - services:51 - 🔌 数据库连接已关闭

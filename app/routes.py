@@ -28,7 +28,9 @@ async def upload_image(
         ".jpeg": "image/jpeg",
         ".png": "image/png",
         ".webp": "image/webp",
-        ".bmp": "image/bmp"
+        ".bmp": "image/bmp",
+        ".wav": "audio/wav",
+        ".mp3": "audio/mpeg"
     }.values()
 
     is_allowed = file.content_type in allowed_mime_types

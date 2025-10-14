@@ -32,7 +32,7 @@ class Settings(BaseSettings):
     api_token: str = Field(default="sk-aprkowokfbpnaxwqugryseawqyidqqrtuifmlwyuzpdgjehl", description="SiliconFlow API令牌")
     chat_history_length: int = Field(default=10, description="历史聊天记录条数")
     max_image_size: int = Field(default=10 * 1024 * 1024, description="最大图片大小（10MB）")
-    supported_formats: list[str] = Field(default=[".jpg", ".jpeg", ".png", ".webp", ".bmp"], description="支持的图片格式")
+    supported_formats: list[str] = Field(default=[".jpg", ".jpeg", ".png", ".webp", ".bmp", ".wav", ".mp3"], description="支持的图片格式")
 
     # -------------------------- 路径配置 --------------------------
     upload_dir: Path = BASE_DIR / "uploads"        # 根目录/uploads/
