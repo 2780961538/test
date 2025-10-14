@@ -87,3 +87,67 @@
 2025-10-14 13:53:56,876 - media_api - INFO - services:51 - 同步处理完成：file_id=img_06433e17a51f | Token消耗=591
 2025-10-14 13:53:57,803 - media_api - INFO - services:51 - ✅ 数据库连接成功
 2025-10-14 13:53:57,808 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 13:59:47,574 - media_api - INFO - services:51 - 图片保存成功：file_id=img_1ae034551073 | 本地路径=D:\projects\module-10-image-port\uploads\img_1ae034551073.jpg | 访问URL=http://0.0.0.0:8000/static/images/img_1ae034551073.jpg
+2025-10-14 13:59:48,514 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 13:59:48,519 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 13:59:59,855 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 13:59:59,861 - media_api - INFO - services:51 - 查询成功：file_id=img_1ae034551073
+2025-10-14 13:59:59,862 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 13:59:59,865 - media_api - INFO - services:51 - 异步任务提交成功：task_id=3ef5d728-7b3d-41f7-99ab-5c9e072fc41b | file_id=img_1ae034551073
+2025-10-14 13:59:59,869 - media_api - INFO - services:51 - 开始执行异步任务：task_id=3ef5d728-7b3d-41f7-99ab-5c9e072fc41b，file_id=img_1ae034551073
+2025-10-14 13:59:59,870 - media_api - INFO - services:51 - 开始调用模型：路径=img_1ae034551073.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=image
+2025-10-14 14:00:04,619 - media_api - INFO - services:51 - 模型调用成功：Token消耗=617 | 描述长度=482字
+2025-10-14 14:00:05,470 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:00:05,476 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:00:05,476 - media_api - INFO - services:51 - 异步任务执行成功：task_id=3ef5d728-7b3d-41f7-99ab-5c9e072fc41b，file_id=img_1ae034551073
+2025-10-14 14:00:11,688 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=3ef5d728-7b3d-41f7-99ab-5c9e072fc41b | file_id=img_1ae034551073
+2025-10-14 14:00:28,180 - media_api - INFO - services:51 - 图片保存成功：file_id=img_d90c25ce68fa | 本地路径=D:\projects\module-10-image-port\uploads\img_d90c25ce68fa.wav | 访问URL=http://0.0.0.0:8000/static/images/img_d90c25ce68fa.wav
+2025-10-14 14:00:29,108 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:00:29,114 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:00:39,901 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:00:39,906 - media_api - INFO - services:51 - 查询成功：file_id=img_d90c25ce68fa
+2025-10-14 14:00:39,909 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:00:39,909 - media_api - INFO - services:51 - 开始同步处理图片：file_id=img_d90c25ce68fa | 本地路径=D:\projects\module-10-image-port\uploads\img_d90c25ce68fa.wav
+2025-10-14 14:00:39,910 - media_api - INFO - services:51 - 开始调用模型：路径=img_d90c25ce68fa.wav | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=audio
+2025-10-14 14:00:43,320 - media_api - INFO - services:51 - 模型调用成功：Token消耗=485 | 描述长度=265字
+2025-10-14 14:00:43,324 - media_api - INFO - services:51 - 同步处理完成：file_id=img_d90c25ce68fa | Token消耗=485
+2025-10-14 14:00:44,228 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:00:44,233 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:00:51,174 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:00:51,180 - media_api - INFO - services:51 - 查询成功：file_id=img_d90c25ce68fa
+2025-10-14 14:00:51,182 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:00:51,184 - media_api - INFO - services:51 - 异步任务提交成功：task_id=5097f652-ff0f-410b-9254-f7ebb140e889 | file_id=img_d90c25ce68fa
+2025-10-14 14:00:51,186 - media_api - INFO - services:51 - 开始执行异步任务：task_id=5097f652-ff0f-410b-9254-f7ebb140e889，file_id=img_d90c25ce68fa
+2025-10-14 14:00:51,186 - media_api - INFO - services:51 - 开始调用模型：路径=img_d90c25ce68fa.wav | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=audio
+2025-10-14 14:00:55,690 - media_api - INFO - services:51 - 模型调用成功：Token消耗=612 | 描述长度=459字
+2025-10-14 14:00:56,588 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:00:56,594 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:00:56,594 - media_api - INFO - services:51 - 异步任务执行成功：task_id=5097f652-ff0f-410b-9254-f7ebb140e889，file_id=img_d90c25ce68fa
+2025-10-14 14:00:58,916 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=5097f652-ff0f-410b-9254-f7ebb140e889 | file_id=img_d90c25ce68fa
+2025-10-14 14:01:15,210 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=5097f652-ff0f-410b-9254-f7ebb140e889 | file_id=img_d90c25ce68fa
+2025-10-14 14:01:23,970 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:01:23,977 - media_api - INFO - services:51 - 查询成功：file_id=img_d90c25ce68fa
+2025-10-14 14:01:23,979 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:01:23,982 - media_api - INFO - services:51 - 异步任务提交成功：task_id=17a1bd21-ab71-4d50-8d6f-fcdfda0bd8af | file_id=img_d90c25ce68fa
+2025-10-14 14:01:23,984 - media_api - INFO - services:51 - 开始执行异步任务：task_id=17a1bd21-ab71-4d50-8d6f-fcdfda0bd8af，file_id=img_d90c25ce68fa
+2025-10-14 14:01:23,984 - media_api - INFO - services:51 - 开始调用模型：路径=img_d90c25ce68fa.wav | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=audio
+2025-10-14 14:01:28,636 - media_api - INFO - services:51 - 模型调用成功：Token消耗=694 | 描述长度=582字
+2025-10-14 14:01:29,530 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:01:29,535 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:01:29,536 - media_api - INFO - services:51 - 异步任务执行成功：task_id=17a1bd21-ab71-4d50-8d6f-fcdfda0bd8af，file_id=img_d90c25ce68fa
+2025-10-14 14:01:30,772 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=17a1bd21-ab71-4d50-8d6f-fcdfda0bd8af | file_id=img_d90c25ce68fa
+2025-10-14 14:01:32,468 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=17a1bd21-ab71-4d50-8d6f-fcdfda0bd8af | file_id=img_d90c25ce68fa
+2025-10-14 14:01:39,868 - media_api - INFO - services:51 - 图片保存成功：file_id=img_5fe7c71d2b3b | 本地路径=D:\projects\module-10-image-port\uploads\img_5fe7c71d2b3b.mp3 | 访问URL=http://0.0.0.0:8000/static/images/img_5fe7c71d2b3b.mp3
+2025-10-14 14:01:40,771 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:01:40,777 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:01:48,726 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:01:48,732 - media_api - INFO - services:51 - 查询成功：file_id=img_5fe7c71d2b3b
+2025-10-14 14:01:48,735 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:01:48,739 - media_api - INFO - services:51 - 异步任务提交成功：task_id=1bd7a81a-56a0-4899-b1ff-06b0830935db | file_id=img_5fe7c71d2b3b
+2025-10-14 14:01:48,740 - media_api - INFO - services:51 - 开始执行异步任务：task_id=1bd7a81a-56a0-4899-b1ff-06b0830935db，file_id=img_5fe7c71d2b3b
+2025-10-14 14:01:48,741 - media_api - INFO - services:51 - 开始调用模型：路径=img_5fe7c71d2b3b.mp3 | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=audio
+2025-10-14 14:01:51,458 - media_api - INFO - services:51 - 模型调用成功：Token消耗=362 | 描述长度=237字
+2025-10-14 14:01:52,326 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:01:52,332 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:01:52,332 - media_api - INFO - services:51 - 异步任务执行成功：task_id=1bd7a81a-56a0-4899-b1ff-06b0830935db，file_id=img_5fe7c71d2b3b
+2025-10-14 14:01:55,378 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=1bd7a81a-56a0-4899-b1ff-06b0830935db | file_id=img_5fe7c71d2b3b
