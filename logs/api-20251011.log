@@ -1,0 +1,434 @@
+2025-10-11 10:46:39,032 - image_api - INFO - 服务启动成功 - 地址: http://0.0.0.0:8000
+2025-10-11 10:46:39,038 - image_api - INFO - 服务启动成功 - 地址: http://0.0.0.0:8000
+2025-10-11 10:46:39,039 - image_api - INFO - 服务启动成功 - 地址: http://0.0.0.0:8000
+2025-10-11 10:46:39,067 - image_api - INFO - 服务启动成功 - 地址: http://0.0.0.0:8000
+2025-10-11 10:46:39,107 - image_api - INFO - 服务已关闭
+2025-10-11 10:46:39,107 - image_api - INFO - 服务已关闭
+2025-10-11 10:52:37,146 - image_api - INFO - 服务已关闭
+2025-10-11 10:52:45,992 - image_api - INFO - 服务启动成功 - 地址: http://127.0.0.1:8000
+2025-10-11 10:53:47,069 - image_api - INFO - 服务已关闭
+2025-10-11 10:53:47,864 - image_api - INFO - 服务启动成功 - 地址: http://127.0.0.1:8000
+2025-10-11 11:04:40,865 - image_api - INFO - 服务已关闭
+2025-10-11 11:04:41,699 - image_api - INFO - ✅ 图片处理API服务启动成功！
+📚 文档地址：http://127.0.0.1:8000/docs
+📖 备用文档：http://127.0.0.1:8000/redoc
+2025-10-11 11:17:28,543 - image_api - INFO - 服务启动成功，文档地址：http://127.0.0.1:8000/docs
+2025-10-11 11:34:06,723 - image_api - INFO - ✅ 服务启动成功！
+2025-10-11 11:34:06,723 - image_api - INFO - 🔧 API前缀：/api/v1
+2025-10-11 11:34:06,723 - image_api - INFO - 📌 示例接口：http://127.0.0.1:8000/api/v1/image/upload
+2025-10-11 11:49:12,427 - image_api - INFO - ✅ 服务启动成功！API前缀：/api/v1
+2025-10-11 11:50:36,056 - image_api - ERROR - 用户test_user_001上传失败：不支持的文件格式，仅支持 ['jpg', 'png', 'webp', 'bmp']
+2025-10-11 11:54:55,468 - image_api - ERROR - 用户test_user_001上传失败：不支持的文件格式，仅支持 ['jpg', 'png', 'webp', 'bmp']
+2025-10-11 11:55:06,385 - image_api - INFO - ✅ 服务启动成功！API前缀：/api/v1
+2025-10-11 11:55:11,157 - image_api - INFO - 用户test_user_001上传图片成功：image_id=img_49145e94de75，保存路径=uploads\img_49145e94de75.jpg
+2025-10-11 11:55:11,160 - image_api - INFO - 用户test_user_001开始处理图片：image_id=img_49145e94de75，图片路径=uploads\img_49145e94de75.jpg
+2025-10-11 11:55:11,160 - image_api - INFO - 开始处理图片 - 文件名: img_49145e94de75.jpg, 历史记录条数: 0
+2025-10-11 11:55:11,438 - image_api - ERROR - 图片处理失败 - 文件名: img_49145e94de75.jpg, 错误: 401 Client Error: Unauthorized for url: https://api.siliconflow.cn/v1/chat/completions
+2025-10-11 11:55:11,438 - image_api - ERROR - 用户test_user_001处理异常：image_id=img_49145e94de75，处理失败：401 Client Error: Unauthorized for url: https://api.siliconflow.cn/v1/chat/completions
+2025-10-11 11:56:53,532 - image_api - INFO - ✅ 服务启动成功！API前缀：/api/v1
+2025-10-11 11:57:01,669 - image_api - INFO - 用户test_user_001上传图片成功：image_id=img_52f21a8d2cac，保存路径=uploads\img_52f21a8d2cac.jpg
+2025-10-11 11:57:01,671 - image_api - INFO - 用户test_user_001开始处理图片：image_id=img_52f21a8d2cac，图片路径=uploads\img_52f21a8d2cac.jpg
+2025-10-11 11:57:01,671 - image_api - INFO - 开始处理图片 - 文件名: img_52f21a8d2cac.jpg, 历史记录条数: 0
+2025-10-11 11:57:17,623 - image_api - INFO - 图片处理完成 - 文件名: img_52f21a8d2cac.jpg, token消耗: 166
+2025-10-11 11:57:17,626 - image_api - INFO - 用户test_user_001处理图片成功：image_id=img_52f21a8d2cac，token消耗=166
+2025-10-11 11:57:17,632 - image_api - INFO - 开始处理图片 - 文件名: img_52f21a8d2cac.jpg, 历史记录条数: 0
+2025-10-11 11:57:41,551 - image_api - INFO - 图片处理完成 - 文件名: img_52f21a8d2cac.jpg, token消耗: 236
+2025-10-11 12:00:01,827 - image_api - INFO - ✅ 服务启动成功！API前缀：/api/v1
+2025-10-11 12:00:05,667 - image_api - INFO - 用户test_user_001上传图片成功：image_id=img_59103c2cc3df，保存路径=uploads\img_59103c2cc3df.jpg
+2025-10-11 12:00:05,670 - image_api - INFO - 用户test_user_001开始处理图片：image_id=img_59103c2cc3df，图片路径=uploads\img_59103c2cc3df.jpg
+2025-10-11 12:00:05,670 - image_api - INFO - 开始处理图片 - 文件名: img_59103c2cc3df.jpg, 历史记录条数: 0
+2025-10-11 12:00:08,021 - image_api - INFO - 图片处理完成 - 文件名: img_59103c2cc3df.jpg, token消耗: 164
+2025-10-11 12:00:08,025 - image_api - INFO - 用户test_user_001处理图片成功：image_id=img_59103c2cc3df，token消耗=164
+2025-10-11 12:00:08,028 - image_api - INFO - 开始处理图片 - 文件名: img_59103c2cc3df.jpg, 历史记录条数: 0
+2025-10-11 12:00:18,066 - image_api - INFO - 图片处理完成 - 文件名: img_59103c2cc3df.jpg, token消耗: 179
+2025-10-11 12:39:36,633 - image_api - INFO - ✅ 服务启动成功！API前缀：/api/v1
+2025-10-11 12:39:42,824 - image_api - INFO - 用户test_user_001上传图片成功：image_id=img_f70613adfa30，保存路径=uploads\img_f70613adfa30.jpg
+2025-10-11 12:39:42,826 - image_api - INFO - 用户test_user_001开始处理图片：image_id=img_f70613adfa30，图片路径=uploads\img_f70613adfa30.jpg
+2025-10-11 12:39:42,827 - image_api - INFO - 开始处理图片 - 文件名: img_f70613adfa30.jpg, 历史记录条数: 0
+2025-10-11 12:39:46,086 - image_api - INFO - 图片处理完成 - 文件名: img_f70613adfa30.jpg, token消耗: 178
+2025-10-11 12:39:46,089 - image_api - INFO - 用户test_user_001处理图片成功：image_id=img_f70613adfa30，token消耗=178
+2025-10-11 12:39:46,091 - image_api - INFO - 开始处理图片 - 文件名: img_f70613adfa30.jpg, 历史记录条数: 0
+2025-10-11 12:39:50,359 - image_api - INFO - 图片处理完成 - 文件名: img_f70613adfa30.jpg, token消耗: 220
+2025-10-11 12:42:56,628 - image_api - INFO - ✅ 服务启动成功！API前缀：/api/v1
+2025-10-11 12:42:58,506 - image_api - INFO - 用户test_user_001上传图片成功：image_id=img_97a32f619ab0，保存路径=uploads\img_97a32f619ab0.jpg
+2025-10-11 12:42:58,509 - image_api - INFO - 用户test_user_001开始处理图片：image_id=img_97a32f619ab0，图片路径=uploads\img_97a32f619ab0.jpg
+2025-10-11 12:42:58,509 - image_api - INFO - 开始处理图片 - 文件名: img_97a32f619ab0.jpg, 历史记录条数: 0
+2025-10-11 12:43:02,714 - image_api - INFO - 图片处理完成 - 文件名: img_97a32f619ab0.jpg, token消耗: 227
+2025-10-11 12:43:02,718 - image_api - INFO - 用户test_user_001处理图片成功：image_id=img_97a32f619ab0，token消耗=227
+2025-10-11 12:43:02,720 - image_api - INFO - 开始处理图片 - 文件名: img_97a32f619ab0.jpg, 历史记录条数: 0
+2025-10-11 12:43:05,169 - image_api - INFO - 图片处理完成 - 文件名: img_97a32f619ab0.jpg, token消耗: 167
+2025-10-11 12:50:20,978 - image_api - INFO - ✅ 服务启动成功！API前缀：/api/v1
+2025-10-11 12:56:30,113 - image_api - INFO - ✅ 图片处理服务启动成功！API前缀：/api/v1，服务地址：http://127.0.0.1:8000，文档地址：http://127.0.0.1:8000/docs
+2025-10-11 12:56:34,348 - image_api - INFO - 用户[test_user_001]图片保存成功：路径=D:\Image recognition\agents\module-10-image-port\uploads\img_1eb88aa996a7.jpg
+2025-10-11 13:00:44,175 - image_api - INFO - ✅ 图片处理服务启动成功！API前缀：/api/v1，服务地址：http://127.0.0.1:8000，文档地址：http://127.0.0.1:8000/docs
+2025-10-11 13:00:47,273 - image_api - INFO - 用户[test_user_001]图片保存成功：imageId=[img_e63c39f60fa3]，路径=[D:\Image recognition\agents\module-10-image-port\uploads\img_e63c39f60fa3.jpg]
+2025-10-11 13:00:47,290 - image_api - WARNING - 用户[test_user_001]上传异常，已删除垃圾文件：[D:\Image recognition\agents\module-10-image-port\uploads\img_e63c39f60fa3.jpg]
+2025-10-11 13:00:47,290 - image_api - ERROR - 用户[test_user_001]上传接口发生500错误（文件名：test1.jpg）
+Traceback (most recent call last):
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\connection_cext.py", line 772, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: Unknown column 'image_url' in 'field list'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 72, in insert_image
+    self.cursor.execute(
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\cursor_cext.py", line 353, in execute
+    self._connection.cmd_query(
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\connection_cext.py", line 781, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1054 (42S22): Unknown column 'image_url' in 'field list'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\routes.py", line 108, in upload_image
+    db.insert_image(
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 87, in insert_image
+    raise Exception(f"插入图片记录失败（表：ai_img_speech_recognition）: {str(e)}")
+Exception: 插入图片记录失败（表：ai_img_speech_recognition）: 1054 (42S22): Unknown column 'image_url' in 'field list'
+2025-10-11 13:14:39,701 - image_api - INFO - ✅ 图片处理服务启动成功！API前缀：/api/v1，服务地址：http://127.0.0.1:8000，文档地址：http://127.0.0.1:8000/docs
+2025-10-11 13:14:52,927 - image_api - INFO - 用户[test_user_001]图片保存成功：imageId=[img_2555d8a44fa0]，路径=[D:\Image recognition\agents\module-10-image-port\uploads\img_2555d8a44fa0.jpg]
+2025-10-11 13:14:52,968 - image_api - WARNING - 用户[test_user_001]上传异常，已删除垃圾文件：[D:\Image recognition\agents\module-10-image-port\uploads\img_2555d8a44fa0.jpg]
+2025-10-11 13:14:52,968 - image_api - ERROR - 用户[test_user_001]上传接口发生500错误（文件名：test1.jpg）
+Traceback (most recent call last):
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\connection_cext.py", line 772, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: Unknown column 'image_url' in 'field list'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 72, in insert_image
+    self.cursor.execute(
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\cursor_cext.py", line 353, in execute
+    self._connection.cmd_query(
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\connection_cext.py", line 781, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1054 (42S22): Unknown column 'image_url' in 'field list'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\routes.py", line 108, in upload_image
+    db.insert_image(
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 87, in insert_image
+    raise Exception(f"插入图片记录失败（表：ai_img_speech_recognition）: {str(e)}")
+Exception: 插入图片记录失败（表：ai_img_speech_recognition）: 1054 (42S22): Unknown column 'image_url' in 'field list'
+2025-10-11 13:21:52,687 - image_api - INFO - ✅ 图片处理服务启动成功！API前缀：/api/v1，服务地址：http://127.0.0.1:8000，文档地址：http://127.0.0.1:8000/docs
+2025-10-11 13:21:56,893 - image_api - INFO - 用户[test_user_001]图片保存成功：imageId=[img_3c82c4690654]，路径=[D:\Image recognition\agents\module-10-image-port\uploads\img_3c82c4690654.jpg]
+2025-10-11 13:21:56,911 - image_api - WARNING - 用户[test_user_001]上传异常，已删除垃圾文件：[D:\Image recognition\agents\module-10-image-port\uploads\img_3c82c4690654.jpg]
+2025-10-11 13:21:56,911 - image_api - ERROR - 用户[test_user_001]上传接口发生500错误（文件名：test1.jpg）
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 74, in insert_image
+    self.cursor.execute(
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\cursor_cext.py", line 335, in execute
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Not all parameters were used in the SQL statement
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\routes.py", line 108, in upload_image
+    db.insert_image(
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 89, in insert_image
+    raise Exception(f"插入图片记录失败（表：ai_img_speech_recognition）: {str(e)}")
+Exception: 插入图片记录失败（表：ai_img_speech_recognition）: Not all parameters were used in the SQL statement
+2025-10-11 13:28:29,621 - image_api - INFO - ✅ 图片处理服务启动成功！API前缀：/api/v1，服务地址：http://127.0.0.1:8000，文档地址：http://127.0.0.1:8000/docs
+2025-10-11 13:42:04,535 - image_api - INFO - ✅ 图片处理服务启动成功！API前缀：/api/v1，服务地址：http://127.0.0.1:8000，文档地址：http://127.0.0.1:8000/docs
+2025-10-11 13:46:27,535 - image_api - INFO - ✅ 图片处理服务启动成功！服务地址：http://127.0.0.1:8000，文档地址：http://127.0.0.1:8000/docs，API前缀：/api/v1
+2025-10-11 13:46:40,172 - image_api - ERROR - 用户[test_user_001]上传失败：不支持的文件格式！仅允许：['image/jpeg', 'image/png', 'image/webp', 'image/bmp']，当前格式：None
+2025-10-11 13:49:19,312 - image_api - INFO - 用户[test_user_001]图片保存成功：file_id=[img_f96365757f6f]，路径=[D:\Image recognition\agents\module-10-image-port\uploads\img_f96365757f6f.jpg]
+2025-10-11 13:49:19,377 - image_api - INFO - ✅ 数据库连接成功（ai_img_speech_recognition表）
+2025-10-11 13:49:19,381 - image_api - INFO - 用户[test_user_001]数据库记录插入成功：file_id=[img_f96365757f6f]
+2025-10-11 13:49:19,381 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 13:52:39,754 - image_api - INFO - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 13:52:43,323 - image_api - INFO - 用户[test_user_001]图片保存成功：file_id=[img_d67fbf11e907]
+2025-10-11 13:52:43,340 - image_api - INFO - 数据库连接成功
+2025-10-11 13:52:43,355 - image_api - INFO - 数据库连接成功
+2025-10-11 13:58:02,460 - image_api - INFO - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 13:58:05,486 - image_api - INFO - 用户[test_user_001]图片保存成功：file_id=[img_ff93b1003d7c]，路径=[D:\Image recognition\agents\module-10-image-port\uploads\img_ff93b1003d7c.jpg]
+2025-10-11 13:58:05,504 - image_api - INFO - ✅ 数据库连接成功（ai_img_speech_recognition表）
+2025-10-11 13:58:05,506 - image_api - INFO - 数据库插入成功：file_id=[img_ff93b1003d7c]
+2025-10-11 13:58:05,507 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 13:58:05,519 - image_api - INFO - ✅ 数据库连接成功（ai_img_speech_recognition表）
+2025-10-11 13:58:05,520 - image_api - INFO - 查询图片成功：file_id=[img_ff93b1003d7c]
+2025-10-11 13:58:05,520 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 13:58:05,530 - image_api - INFO - 用户[test_user_001]图片处理完成：file_id=[img_ff93b1003d7c]，Token消耗=[185]
+2025-10-11 13:58:05,540 - image_api - INFO - ✅ 数据库连接成功（ai_img_speech_recognition表）
+2025-10-11 13:58:05,543 - image_api - INFO - 数据库更新成功：file_id=[img_ff93b1003d7c]
+2025-10-11 13:58:05,543 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:00:32,211 - image_api - INFO - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 14:00:33,960 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:00:33,963 - image_api - INFO - 插入记录：file_id=[img_fd24f7ca18f5]
+2025-10-11 14:00:33,964 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:00:33,977 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:00:33,983 - image_api - INFO - 查询图片：file_id=[img_fd24f7ca18f5]，结果=存在
+2025-10-11 14:00:33,984 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:00:33,995 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:00:33,997 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:02:35,410 - image_api - INFO - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 14:02:38,474 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:02:38,493 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:02:38,499 - image_api - ERROR - 查询失败：Object of type Decimal is not JSON serializable
+2025-10-11 14:02:38,510 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:04:03,335 - image_api - INFO - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 14:04:05,360 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:04:05,364 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:04:05,374 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:04:05,379 - image_api - INFO - 查询成功：file_id=img_4bbf3ccf7916
+2025-10-11 14:04:05,380 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:04:05,390 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:04:05,393 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:16:55,291 - image_api - INFO - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 14:18:34,085 - image_api - INFO - 图片保存成功：file_id=img_4499b0ede7fa，路径=D:\Image recognition\agents\module-10-image-port\uploads\img_4499b0ede7fa.jpg
+2025-10-11 14:18:34,127 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:18:34,130 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:18:34,141 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:18:34,147 - image_api - INFO - 查询成功：file_id=img_4499b0ede7fa
+2025-10-11 14:18:34,147 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:18:34,150 - image_api - INFO - 开始处理图片：file_id=img_4499b0ede7fa，路径=D:\Image recognition\agents\module-10-image-port\uploads\img_4499b0ede7fa.jpg
+2025-10-11 14:18:34,150 - image_api - INFO - 开始调用模型处理图片：路径=img_4499b0ede7fa.jpg，模型=Qwen/Qwen2.5-VL-72B-Instruct
+2025-10-11 14:18:43,038 - image_api - INFO - 模型调用成功：Token消耗=316，描述长度=359字
+2025-10-11 14:18:43,040 - image_api - INFO - 图片处理完成：file_id=img_4499b0ede7fa，Token消耗=316
+2025-10-11 14:18:43,054 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:18:43,059 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:18:43,076 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:18:43,085 - image_api - INFO - 查询成功：file_id=img_4499b0ede7fa
+2025-10-11 14:18:43,086 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:59:22,159 - image_api - INFO - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 14:59:59,629 - image_api - INFO - 图片保存成功：file_id=img_0b3bb14a5a44，路径=D:\module-10-image-port\uploads\img_0b3bb14a5a44.jpg
+2025-10-11 14:59:59,669 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:59:59,672 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:59:59,685 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 14:59:59,691 - image_api - INFO - 查询成功：file_id=img_0b3bb14a5a44
+2025-10-11 14:59:59,692 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 14:59:59,694 - image_api - INFO - 开始处理图片：file_id=img_0b3bb14a5a44，路径=D:\module-10-image-port\uploads\img_0b3bb14a5a44.jpg
+2025-10-11 14:59:59,694 - image_api - INFO - 开始调用模型处理图片：路径=img_0b3bb14a5a44.jpg，模型=Qwen/Qwen2.5-VL-72B-Instruct
+2025-10-11 15:00:05,938 - image_api - INFO - 模型调用成功：Token消耗=307，描述长度=334字
+2025-10-11 15:00:05,940 - image_api - INFO - 图片处理完成：file_id=img_0b3bb14a5a44，Token消耗=307
+2025-10-11 15:00:05,953 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 15:00:05,957 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 15:00:05,974 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 15:00:05,981 - image_api - INFO - 查询成功：file_id=img_0b3bb14a5a44
+2025-10-11 15:00:05,981 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 15:15:44,379 - image_api - INFO - ✅ 服务启动成功！地址：http://0.0.0.0:8000
+2025-10-11 15:18:16,758 - image_api - INFO - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 15:18:25,196 - image_api - INFO - 图片保存成功：file_id=img_aa3cf99f525f，路径=D:\module-10-image-port\uploads\img_aa3cf99f525f.jpg
+2025-10-11 15:18:25,233 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 15:18:25,236 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 15:18:25,248 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 15:18:25,254 - image_api - INFO - 查询成功：file_id=img_aa3cf99f525f
+2025-10-11 15:18:25,255 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 15:18:25,257 - image_api - INFO - 开始处理图片：file_id=img_aa3cf99f525f，路径=D:\module-10-image-port\uploads\img_aa3cf99f525f.jpg
+2025-10-11 15:18:25,257 - image_api - INFO - 开始调用模型：路径=img_aa3cf99f525f.jpg，模型=Qwen/Qwen2.5-VL-72B-Instruct
+2025-10-11 15:18:36,660 - image_api - INFO - 模型调用成功：Token消耗=301，描述长度=319字
+2025-10-11 15:18:36,663 - image_api - INFO - 图片处理完成：file_id=img_aa3cf99f525f，Token消耗=301
+2025-10-11 15:18:36,683 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 15:18:36,691 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 15:18:36,707 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 15:18:36,712 - image_api - INFO - 查询成功：file_id=img_aa3cf99f525f
+2025-10-11 15:18:36,715 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 15:28:54,921 - image_api - INFO - 图片保存成功：file_id=img_78135d9843dc，路径=D:\module-10-image-port\uploads\img_78135d9843dc.jpg
+2025-10-11 15:28:54,958 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 15:28:54,961 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 15:33:09,117 - image_api - INFO - 图片保存成功：file_id=img_329e0514dd29，路径=D:\module-10-image-port\uploads\img_329e0514dd29.jpg
+2025-10-11 15:33:09,130 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 15:33:09,134 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 15:33:16,479 - image_api - INFO - 开始处理图片：file_id=img_329e0514dd29，路径=D:\module-10-image-port\uploads\img_329e0514dd29.jpg
+2025-10-11 15:33:16,479 - image_api - INFO - 开始调用模型：路径=img_329e0514dd29.jpg，模型=Qwen/Qwen2.5-VL-72B-Instruct
+2025-10-11 15:33:50,479 - image_api - INFO - 模型调用成功：Token消耗=3801，描述长度=370字
+2025-10-11 15:33:50,481 - image_api - INFO - 图片处理完成：file_id=img_329e0514dd29，Token消耗=3801
+2025-10-11 15:33:50,496 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 15:33:50,505 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:15:53,596 - image_api - INFO - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 17:16:03,227 - image_api - INFO - 图片保存成功：file_id=img_4d16918b617b，路径=D:\module-10-image-port\uploads\img_4d16918b617b.jpg
+2025-10-11 17:16:03,264 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:16:03,267 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:16:03,280 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:16:03,286 - image_api - INFO - 查询成功：file_id=img_4d16918b617b
+2025-10-11 17:16:03,287 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:16:03,289 - image_api - INFO - 开始处理图片：file_id=img_4d16918b617b，路径=D:\module-10-image-port\uploads\img_4d16918b617b.jpg
+2025-10-11 17:16:03,290 - image_api - INFO - 开始调用模型：路径=img_4d16918b617b.jpg，模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-11 17:16:24,856 - image_api - INFO - 模型调用成功：Token消耗=692，描述长度=997字
+2025-10-11 17:16:24,857 - image_api - INFO - 图片处理完成：file_id=img_4d16918b617b，Token消耗=692
+2025-10-11 17:16:24,869 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:16:24,874 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:16:31,060 - image_api - INFO - 异步任务已提交：file_id=img_4d16918b617b, task_id=89efaab7-4128-4964-b91b-d0a207d166b1
+2025-10-11 17:20:46,434 - image_api - INFO - 图片保存成功：file_id=img_36c560ad1411，路径=D:\module-10-image-port\uploads\img_36c560ad1411.jpg
+2025-10-11 17:20:46,448 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:20:46,453 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:20:46,496 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:20:46,503 - image_api - INFO - 查询成功：file_id=img_36c560ad1411
+2025-10-11 17:20:46,504 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:20:46,507 - image_api - INFO - 开始处理图片：file_id=img_36c560ad1411，路径=D:\module-10-image-port\uploads\img_36c560ad1411.jpg
+2025-10-11 17:20:46,507 - image_api - INFO - 开始调用模型：路径=img_36c560ad1411.jpg，模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-11 17:20:59,240 - image_api - INFO - 模型调用成功：Token消耗=467，描述长度=591字
+2025-10-11 17:20:59,241 - image_api - INFO - 图片处理完成：file_id=img_36c560ad1411，Token消耗=467
+2025-10-11 17:20:59,252 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:20:59,256 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:20:59,260 - image_api - INFO - 异步任务已提交：file_id=img_36c560ad1411, task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d
+2025-10-11 17:21:01,295 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:03,298 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:05,301 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:07,305 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:09,310 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:11,313 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:13,316 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:15,319 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:17,323 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:19,329 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:21,333 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:23,343 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:25,348 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:27,352 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:29,356 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:31,359 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:33,365 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:35,369 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:37,373 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:39,392 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:41,395 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:43,399 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:45,402 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:47,405 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:49,409 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:51,413 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:53,416 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:55,421 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:57,425 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:21:59,430 - image_api - ERROR - 查询任务状态失败：task_id=4d40b9a1-693d-495d-bb97-12eb1ef6440d，错误='AsyncResult' object has no attribute 'started'
+2025-10-11 17:26:05,857 - image_api - INFO - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 17:26:14,406 - image_api - INFO - 图片保存成功：file_id=img_28f32bae0f98 | 本地路径=D:\module-10-image-port\uploads\img_28f32bae0f98.jpg | 访问URL=http://127.0.0.1:8000/static/images/img_28f32bae0f98.jpg
+2025-10-11 17:26:14,444 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:26:14,447 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:26:14,464 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:26:14,470 - image_api - INFO - 查询成功：file_id=img_28f32bae0f98
+2025-10-11 17:26:14,471 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:26:14,474 - image_api - INFO - 开始同步处理图片：file_id=img_28f32bae0f98 | 本地路径=D:\module-10-image-port\uploads\img_28f32bae0f98.jpg
+2025-10-11 17:26:14,474 - image_api - INFO - 开始调用模型：路径=img_28f32bae0f98.jpg，模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-11 17:26:35,049 - image_api - INFO - 模型调用成功：Token消耗=670，描述长度=951字
+2025-10-11 17:26:35,050 - image_api - INFO - 同步处理完成：file_id=img_28f32bae0f98 | Token消耗=670
+2025-10-11 17:26:35,062 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:26:35,066 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:26:35,140 - image_api - INFO - 异步任务提交成功：task_id=115cb889-4618-4683-9823-6e2df2db9a21 | file_id=img_28f32bae0f98
+2025-10-11 17:26:35,141 - image_api - INFO - 开始执行异步任务：task_id=115cb889-4618-4683-9823-6e2df2db9a21，file_id=img_28f32bae0f98
+2025-10-11 17:26:35,141 - image_api - INFO - 开始调用模型：路径=img_28f32bae0f98.jpg，模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-11 17:26:35,143 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:37,147 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:39,149 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:41,152 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:43,157 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:45,160 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:47,163 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:47,522 - image_api - INFO - 模型调用成功：Token消耗=451，描述长度=576字
+2025-10-11 17:26:47,537 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:26:47,555 - image_api - INFO - 异步任务执行成功：task_id=115cb889-4618-4683-9823-6e2df2db9a21，file_id=img_28f32bae0f98
+2025-10-11 17:26:47,556 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:26:49,166 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:51,170 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:53,173 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:55,177 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:57,180 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:26:59,183 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:01,187 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:03,190 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:05,192 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:07,195 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:09,201 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:11,204 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:13,208 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:15,210 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:17,214 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:19,218 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:21,222 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:23,224 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:25,227 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:27,230 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:29,233 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:31,238 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:27:33,242 - image_api - ERROR - task_id=115cb889-4618-4683-9823-6e2df2db9a21 | 任务查询失败：'AsyncResult' object has no attribute 'date_created'
+2025-10-11 17:30:16,131 - image_api - INFO - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 17:30:24,427 - image_api - INFO - 图片保存成功：file_id=img_ca90f2b4dca5 | 本地路径=D:\module-10-image-port\uploads\img_ca90f2b4dca5.jpg | 访问URL=http://127.0.0.1:8000/static/images/img_ca90f2b4dca5.jpg
+2025-10-11 17:30:24,448 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:30:24,456 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:30:24,471 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:30:24,479 - image_api - INFO - 查询成功：file_id=img_ca90f2b4dca5
+2025-10-11 17:30:24,480 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:30:24,482 - image_api - INFO - 开始同步处理图片：file_id=img_ca90f2b4dca5 | 本地路径=D:\module-10-image-port\uploads\img_ca90f2b4dca5.jpg
+2025-10-11 17:30:24,482 - image_api - INFO - 开始调用模型：路径=img_ca90f2b4dca5.jpg，模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-11 17:30:33,118 - image_api - INFO - 模型调用成功：Token消耗=340，描述长度=405字
+2025-10-11 17:30:33,120 - image_api - INFO - 同步处理完成：file_id=img_ca90f2b4dca5 | Token消耗=340
+2025-10-11 17:30:33,134 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:30:33,139 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:30:33,257 - image_api - INFO - 异步任务提交成功：task_id=52631b14-85de-4df9-8283-d8d33cf73fc9 | file_id=img_ca90f2b4dca5
+2025-10-11 17:30:33,258 - image_api - INFO - 开始执行异步任务：task_id=52631b14-85de-4df9-8283-d8d33cf73fc9，file_id=img_ca90f2b4dca5
+2025-10-11 17:30:33,259 - image_api - INFO - 开始调用模型：路径=img_ca90f2b4dca5.jpg，模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-11 17:30:33,263 - image_api - INFO - 任务查询成功（等待中）：task_id=52631b14-85de-4df9-8283-d8d33cf73fc9
+2025-10-11 17:30:35,268 - image_api - INFO - 任务查询成功（等待中）：task_id=52631b14-85de-4df9-8283-d8d33cf73fc9
+2025-10-11 17:30:37,272 - image_api - INFO - 任务查询成功（等待中）：task_id=52631b14-85de-4df9-8283-d8d33cf73fc9
+2025-10-11 17:30:39,276 - image_api - INFO - 任务查询成功（等待中）：task_id=52631b14-85de-4df9-8283-d8d33cf73fc9
+2025-10-11 17:30:41,282 - image_api - INFO - 任务查询成功（等待中）：task_id=52631b14-85de-4df9-8283-d8d33cf73fc9
+2025-10-11 17:30:43,287 - image_api - INFO - 任务查询成功（等待中）：task_id=52631b14-85de-4df9-8283-d8d33cf73fc9
+2025-10-11 17:30:45,291 - image_api - INFO - 任务查询成功（等待中）：task_id=52631b14-85de-4df9-8283-d8d33cf73fc9
+2025-10-11 17:30:46,597 - image_api - INFO - 模型调用成功：Token消耗=516，描述长度=707字
+2025-10-11 17:30:46,616 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:30:46,620 - image_api - INFO - 异步任务执行成功：task_id=52631b14-85de-4df9-8283-d8d33cf73fc9，file_id=img_ca90f2b4dca5
+2025-10-11 17:30:46,621 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:30:47,294 - image_api - INFO - 任务查询成功（已完成）：task_id=52631b14-85de-4df9-8283-d8d33cf73fc9 | file_id=img_ca90f2b4dca5
+2025-10-11 17:30:47,308 - image_api - INFO - ✅ 数据库连接成功
+2025-10-11 17:30:47,314 - image_api - INFO - 查询成功：file_id=img_ca90f2b4dca5
+2025-10-11 17:30:47,316 - image_api - INFO - 🔌 数据库连接已关闭
+2025-10-11 17:37:22,758 - image_api - INFO - services:49 - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 17:37:26,300 - image_api - INFO - services:49 - 图片保存成功：file_id=img_e6d7d6d37fa0 | 路径=D:\module-10-image-port\uploads\img_e6d7d6d37fa0.jpg | URL=http://127.0.0.1:8000/static/images/img_e6d7d6d37fa0.jpg
+2025-10-11 17:37:26,337 - image_api - INFO - services:49 - ✅ 数据库连接成功
+2025-10-11 17:37:26,341 - image_api - INFO - services:49 - 🔌 数据库连接已关闭
+2025-10-11 17:37:26,353 - image_api - INFO - services:49 - ✅ 数据库连接成功
+2025-10-11 17:37:26,360 - image_api - INFO - services:49 - 查询成功：file_id=img_e6d7d6d37fa0
+2025-10-11 17:37:26,361 - image_api - INFO - services:49 - 🔌 数据库连接已关闭
+2025-10-11 17:37:26,373 - image_api - INFO - services:49 - ✅ 数据库连接成功
+2025-10-11 17:37:26,378 - image_api - INFO - services:49 - 查询成功：file_id=img_e6d7d6d37fa0
+2025-10-11 17:37:26,379 - image_api - INFO - services:49 - 🔌 数据库连接已关闭
+2025-10-11 17:37:26,379 - image_api - INFO - services:49 - 开始同步处理：file_id=img_e6d7d6d37fa0 | 路径=D:\module-10-image-port\uploads\img_e6d7d6d37fa0.jpg
+2025-10-11 17:37:26,379 - image_api - INFO - services:49 - 开始调用模型：路径=img_e6d7d6d37fa0.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-11 17:37:38,895 - image_api - INFO - services:49 - 模型调用成功：Token消耗=418 | 描述长度=522字
+2025-10-11 17:37:38,972 - image_api - INFO - services:49 - ✅ 数据库连接成功
+2025-10-11 17:37:39,000 - image_api - INFO - services:49 - 🔌 数据库连接已关闭
+2025-10-11 17:37:39,078 - image_api - INFO - services:49 - ✅ 数据库连接成功
+2025-10-11 17:37:39,107 - image_api - INFO - services:49 - 查询成功：file_id=img_e6d7d6d37fa0
+2025-10-11 17:37:39,123 - image_api - INFO - services:49 - 🔌 数据库连接已关闭
+2025-10-11 17:42:20,161 - image_api - INFO - services:51 - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-11 17:42:24,507 - image_api - INFO - services:51 - 图片保存成功：file_id=img_076c343f6790 | 本地路径=D:\module-10-image-port\uploads\img_076c343f6790.jpg | 访问URL=http://127.0.0.1:8000/static/images/img_076c343f6790.jpg
+2025-10-11 17:42:24,525 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-11 17:42:24,529 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-11 17:42:24,543 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-11 17:42:24,551 - image_api - INFO - services:51 - 查询成功：file_id=img_076c343f6790
+2025-10-11 17:42:24,552 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-11 17:42:24,555 - image_api - INFO - services:51 - 开始同步处理图片：file_id=img_076c343f6790 | 本地路径=D:\module-10-image-port\uploads\img_076c343f6790.jpg
+2025-10-11 17:42:24,555 - image_api - INFO - services:51 - 开始调用模型：路径=img_076c343f6790.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-11 17:42:31,096 - image_api - INFO - services:51 - 模型调用成功：Token消耗=537 | 描述长度=716字
+2025-10-11 17:42:31,097 - image_api - INFO - services:51 - 同步处理完成：file_id=img_076c343f6790 | Token消耗=537
+2025-10-11 17:42:31,107 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-11 17:42:31,113 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-11 17:42:31,187 - image_api - INFO - services:51 - 异步任务提交成功：task_id=12d4dd86-4111-4bb8-82a1-9962cdde99bd | file_id=img_076c343f6790
+2025-10-11 17:42:31,188 - image_api - INFO - services:51 - 开始执行异步任务：task_id=12d4dd86-4111-4bb8-82a1-9962cdde99bd，file_id=img_076c343f6790
+2025-10-11 17:42:31,189 - image_api - INFO - services:51 - 开始调用模型：路径=img_076c343f6790.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-11 17:42:31,191 - image_api - INFO - services:51 - 任务查询成功（等待中）：task_id=12d4dd86-4111-4bb8-82a1-9962cdde99bd
+2025-10-11 17:42:33,195 - image_api - INFO - services:51 - 任务查询成功（等待中）：task_id=12d4dd86-4111-4bb8-82a1-9962cdde99bd
+2025-10-11 17:42:35,199 - image_api - INFO - services:51 - 任务查询成功（等待中）：task_id=12d4dd86-4111-4bb8-82a1-9962cdde99bd
+2025-10-11 17:42:37,202 - image_api - INFO - services:51 - 任务查询成功（等待中）：task_id=12d4dd86-4111-4bb8-82a1-9962cdde99bd
+2025-10-11 17:42:37,836 - image_api - INFO - services:51 - 模型调用成功：Token消耗=591 | 描述长度=798字
+2025-10-11 17:42:37,851 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-11 17:42:37,855 - image_api - INFO - services:51 - 异步任务执行成功：task_id=12d4dd86-4111-4bb8-82a1-9962cdde99bd，file_id=img_076c343f6790
+2025-10-11 17:42:37,856 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-11 17:42:39,205 - image_api - INFO - services:51 - 任务查询成功（已完成）：task_id=12d4dd86-4111-4bb8-82a1-9962cdde99bd | file_id=img_076c343f6790
+2025-10-11 17:42:39,218 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-11 17:42:39,224 - image_api - INFO - services:51 - 查询成功：file_id=img_076c343f6790
+2025-10-11 17:42:39,225 - image_api - INFO - services:51 - 🔌 数据库连接已关闭

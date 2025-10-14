@@ -1,0 +1,141 @@
+2025-10-11 13:00:44,158 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-10-11 13:00:44,175 - image_api - INFO - ✅ 图片处理服务启动成功！API前缀：/api/v1，服务地址：http://127.0.0.1:8000，文档地址：http://127.0.0.1:8000/docs
+2025-10-11 13:00:47,262 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-10-11 13:00:47,267 - urllib3.connectionpool - DEBUG - http://127.0.0.1:8000 "GET / HTTP/1.1" 200 178
+2025-10-11 13:00:47,268 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-10-11 13:00:47,269 - multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_header_field with data[36:55]
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_header_value with data[57:82]
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_part_data with data[86:99]
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_part_end with no data
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_header_field with data[137:156]
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_header_value with data[158:202]
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_part_data with data[206:9721]
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_part_end with no data
+2025-10-11 13:00:47,272 - multipart.multipart - DEBUG - Calling on_end with no data
+2025-10-11 13:00:47,273 - image_api - INFO - 用户[test_user_001]图片保存成功：imageId=[img_e63c39f60fa3]，路径=[D:\Image recognition\agents\module-10-image-port\uploads\img_e63c39f60fa3.jpg]
+2025-10-11 13:00:47,290 - image_api - WARNING - 用户[test_user_001]上传异常，已删除垃圾文件：[D:\Image recognition\agents\module-10-image-port\uploads\img_e63c39f60fa3.jpg]
+2025-10-11 13:00:47,290 - image_api - ERROR - 用户[test_user_001]上传接口发生500错误（文件名：test1.jpg）
+Traceback (most recent call last):
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\connection_cext.py", line 772, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: Unknown column 'image_url' in 'field list'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 72, in insert_image
+    self.cursor.execute(
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\cursor_cext.py", line 353, in execute
+    self._connection.cmd_query(
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\connection_cext.py", line 781, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1054 (42S22): Unknown column 'image_url' in 'field list'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\routes.py", line 108, in upload_image
+    db.insert_image(
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 87, in insert_image
+    raise Exception(f"插入图片记录失败（表：ai_img_speech_recognition）: {str(e)}")
+Exception: 插入图片记录失败（表：ai_img_speech_recognition）: 1054 (42S22): Unknown column 'image_url' in 'field list'
+2025-10-11 13:00:47,293 - urllib3.connectionpool - DEBUG - http://127.0.0.1:8000 "POST /api/v1/image/upload HTTP/1.1" 500 70
+2025-10-11 13:14:39,683 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-10-11 13:14:39,701 - image_api - INFO - ✅ 图片处理服务启动成功！API前缀：/api/v1，服务地址：http://127.0.0.1:8000，文档地址：http://127.0.0.1:8000/docs
+2025-10-11 13:14:52,917 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-10-11 13:14:52,922 - urllib3.connectionpool - DEBUG - http://127.0.0.1:8000 "GET / HTTP/1.1" 200 178
+2025-10-11 13:14:52,924 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-10-11 13:14:52,925 - multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-10-11 13:14:52,925 - multipart.multipart - DEBUG - Calling on_header_field with data[36:55]
+2025-10-11 13:14:52,925 - multipart.multipart - DEBUG - Calling on_header_value with data[57:82]
+2025-10-11 13:14:52,925 - multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-10-11 13:14:52,925 - multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-10-11 13:14:52,925 - multipart.multipart - DEBUG - Calling on_part_data with data[86:99]
+2025-10-11 13:14:52,925 - multipart.multipart - DEBUG - Calling on_part_end with no data
+2025-10-11 13:14:52,925 - multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-10-11 13:14:52,925 - multipart.multipart - DEBUG - Calling on_header_field with data[137:156]
+2025-10-11 13:14:52,925 - multipart.multipart - DEBUG - Calling on_header_value with data[158:202]
+2025-10-11 13:14:52,926 - multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-10-11 13:14:52,926 - multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-10-11 13:14:52,926 - multipart.multipart - DEBUG - Calling on_part_data with data[206:9721]
+2025-10-11 13:14:52,926 - multipart.multipart - DEBUG - Calling on_part_end with no data
+2025-10-11 13:14:52,926 - multipart.multipart - DEBUG - Calling on_end with no data
+2025-10-11 13:14:52,927 - image_api - INFO - 用户[test_user_001]图片保存成功：imageId=[img_2555d8a44fa0]，路径=[D:\Image recognition\agents\module-10-image-port\uploads\img_2555d8a44fa0.jpg]
+2025-10-11 13:14:52,968 - image_api - WARNING - 用户[test_user_001]上传异常，已删除垃圾文件：[D:\Image recognition\agents\module-10-image-port\uploads\img_2555d8a44fa0.jpg]
+2025-10-11 13:14:52,968 - image_api - ERROR - 用户[test_user_001]上传接口发生500错误（文件名：test1.jpg）
+Traceback (most recent call last):
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\connection_cext.py", line 772, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: Unknown column 'image_url' in 'field list'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 72, in insert_image
+    self.cursor.execute(
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\cursor_cext.py", line 353, in execute
+    self._connection.cmd_query(
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\connection_cext.py", line 781, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1054 (42S22): Unknown column 'image_url' in 'field list'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\routes.py", line 108, in upload_image
+    db.insert_image(
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 87, in insert_image
+    raise Exception(f"插入图片记录失败（表：ai_img_speech_recognition）: {str(e)}")
+Exception: 插入图片记录失败（表：ai_img_speech_recognition）: 1054 (42S22): Unknown column 'image_url' in 'field list'
+2025-10-11 13:14:52,971 - urllib3.connectionpool - DEBUG - http://127.0.0.1:8000 "POST /api/v1/image/upload HTTP/1.1" 500 70
+2025-10-11 13:21:52,671 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-10-11 13:21:52,687 - image_api - INFO - ✅ 图片处理服务启动成功！API前缀：/api/v1，服务地址：http://127.0.0.1:8000，文档地址：http://127.0.0.1:8000/docs
+2025-10-11 13:21:56,883 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-10-11 13:21:56,889 - urllib3.connectionpool - DEBUG - http://127.0.0.1:8000 "GET / HTTP/1.1" 200 178
+2025-10-11 13:21:56,890 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-10-11 13:21:56,891 - multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-10-11 13:21:56,891 - multipart.multipart - DEBUG - Calling on_header_field with data[36:55]
+2025-10-11 13:21:56,891 - multipart.multipart - DEBUG - Calling on_header_value with data[57:82]
+2025-10-11 13:21:56,891 - multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-10-11 13:21:56,891 - multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-10-11 13:21:56,892 - multipart.multipart - DEBUG - Calling on_part_data with data[86:99]
+2025-10-11 13:21:56,892 - multipart.multipart - DEBUG - Calling on_part_end with no data
+2025-10-11 13:21:56,892 - multipart.multipart - DEBUG - Calling on_part_begin with no data
+2025-10-11 13:21:56,892 - multipart.multipart - DEBUG - Calling on_header_field with data[137:156]
+2025-10-11 13:21:56,892 - multipart.multipart - DEBUG - Calling on_header_value with data[158:202]
+2025-10-11 13:21:56,892 - multipart.multipart - DEBUG - Calling on_header_end with no data
+2025-10-11 13:21:56,892 - multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2025-10-11 13:21:56,892 - multipart.multipart - DEBUG - Calling on_part_data with data[206:9721]
+2025-10-11 13:21:56,892 - multipart.multipart - DEBUG - Calling on_part_end with no data
+2025-10-11 13:21:56,892 - multipart.multipart - DEBUG - Calling on_end with no data
+2025-10-11 13:21:56,893 - image_api - INFO - 用户[test_user_001]图片保存成功：imageId=[img_3c82c4690654]，路径=[D:\Image recognition\agents\module-10-image-port\uploads\img_3c82c4690654.jpg]
+2025-10-11 13:21:56,911 - image_api - WARNING - 用户[test_user_001]上传异常，已删除垃圾文件：[D:\Image recognition\agents\module-10-image-port\uploads\img_3c82c4690654.jpg]
+2025-10-11 13:21:56,911 - image_api - ERROR - 用户[test_user_001]上传接口发生500错误（文件名：test1.jpg）
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 74, in insert_image
+    self.cursor.execute(
+  File "D:\anaconda\envs\AI\Lib\site-packages\mysql\connector\cursor_cext.py", line 335, in execute
+    raise ProgrammingError(
+mysql.connector.errors.ProgrammingError: Not all parameters were used in the SQL statement
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Image recognition\agents\module-10-image-port\app\routes.py", line 108, in upload_image
+    db.insert_image(
+  File "D:\Image recognition\agents\module-10-image-port\app\database.py", line 89, in insert_image
+    raise Exception(f"插入图片记录失败（表：ai_img_speech_recognition）: {str(e)}")
+Exception: 插入图片记录失败（表：ai_img_speech_recognition）: Not all parameters were used in the SQL statement
+2025-10-11 13:21:56,914 - urllib3.connectionpool - DEBUG - http://127.0.0.1:8000 "POST /api/v1/image/upload HTTP/1.1" 500 70

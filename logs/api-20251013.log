@@ -1,0 +1,185 @@
+2025-10-13 11:42:36,515 - image_api - INFO - services:51 - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-13 11:49:14,514 - image_api - INFO - services:51 - 图片保存成功：file_id=img_5a20b689ee1a | 本地路径=D:\module-10-image-port\uploads\img_5a20b689ee1a.jpg | 访问URL=http://127.0.0.1:8000/static/images/img_5a20b689ee1a.jpg
+2025-10-13 11:49:14,550 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-13 11:49:14,554 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-13 11:49:14,568 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-13 11:49:14,574 - image_api - INFO - services:51 - 查询成功：file_id=img_5a20b689ee1a
+2025-10-13 11:49:14,575 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-13 11:49:14,577 - image_api - INFO - services:51 - 开始同步处理图片：file_id=img_5a20b689ee1a | 本地路径=D:\module-10-image-port\uploads\img_5a20b689ee1a.jpg
+2025-10-13 11:49:14,577 - image_api - INFO - services:51 - 开始调用模型：路径=img_5a20b689ee1a.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 11:49:20,104 - image_api - INFO - services:51 - 模型调用成功：Token消耗=507 | 描述长度=657字
+2025-10-13 11:49:20,107 - image_api - INFO - services:51 - 同步处理完成：file_id=img_5a20b689ee1a | Token消耗=507
+2025-10-13 11:49:20,122 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-13 11:49:20,126 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-13 11:50:23,791 - image_api - ERROR - services:55 - 异步任务提交失败：file_id=img_5a20b689ee1a | 错误信息=Error 10061 connecting to 127.0.0.1:6379. 由于目标计算机积极拒绝，无法连接。.
+2025-10-13 11:52:58,418 - image_api - INFO - services:51 - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-13 11:53:01,977 - image_api - INFO - services:51 - 图片保存成功：file_id=img_f729b6458ec0 | 本地路径=D:\module-10-image-port\uploads\img_f729b6458ec0.jpg | 访问URL=http://127.0.0.1:8000/static/images/img_f729b6458ec0.jpg
+2025-10-13 11:53:01,995 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-13 11:53:01,999 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-13 11:53:02,014 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-13 11:53:02,020 - image_api - INFO - services:51 - 查询成功：file_id=img_f729b6458ec0
+2025-10-13 11:53:02,021 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-13 11:53:02,023 - image_api - INFO - services:51 - 开始同步处理图片：file_id=img_f729b6458ec0 | 本地路径=D:\module-10-image-port\uploads\img_f729b6458ec0.jpg
+2025-10-13 11:53:02,023 - image_api - INFO - services:51 - 开始调用模型：路径=img_f729b6458ec0.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 11:53:13,299 - image_api - INFO - services:51 - 模型调用成功：Token消耗=605 | 描述长度=839字
+2025-10-13 11:53:13,302 - image_api - INFO - services:51 - 同步处理完成：file_id=img_f729b6458ec0 | Token消耗=605
+2025-10-13 11:53:13,320 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-13 11:53:13,325 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-13 11:54:17,037 - image_api - ERROR - services:55 - 异步任务提交失败：file_id=img_f729b6458ec0 | 错误信息=Error 10061 connecting to 127.0.0.1:6379. 由于目标计算机积极拒绝，无法连接。.
+2025-10-13 11:55:19,132 - image_api - INFO - services:51 - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-13 11:55:25,517 - image_api - INFO - services:51 - 图片保存成功：file_id=img_4b3ecfb004c9 | 本地路径=D:\module-10-image-port\uploads\img_4b3ecfb004c9.jpg | 访问URL=http://127.0.0.1:8000/static/images/img_4b3ecfb004c9.jpg
+2025-10-13 11:55:25,534 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-13 11:55:25,537 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-13 11:55:25,551 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-13 11:55:25,557 - image_api - INFO - services:51 - 查询成功：file_id=img_4b3ecfb004c9
+2025-10-13 11:55:25,557 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-13 11:55:25,560 - image_api - INFO - services:51 - 开始同步处理图片：file_id=img_4b3ecfb004c9 | 本地路径=D:\module-10-image-port\uploads\img_4b3ecfb004c9.jpg
+2025-10-13 11:55:25,560 - image_api - INFO - services:51 - 开始调用模型：路径=img_4b3ecfb004c9.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 11:55:28,994 - image_api - INFO - services:51 - 模型调用成功：Token消耗=307 | 描述长度=364字
+2025-10-13 11:55:28,996 - image_api - INFO - services:51 - 同步处理完成：file_id=img_4b3ecfb004c9 | Token消耗=307
+2025-10-13 11:55:29,007 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-13 11:55:29,011 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-13 11:55:29,099 - image_api - INFO - services:51 - 异步任务提交成功：task_id=bf79cfb7-4ce5-42df-b32c-3df65f95e8b8 | file_id=img_4b3ecfb004c9
+2025-10-13 11:55:29,100 - image_api - INFO - services:51 - 开始执行异步任务：task_id=bf79cfb7-4ce5-42df-b32c-3df65f95e8b8，file_id=img_4b3ecfb004c9
+2025-10-13 11:55:29,100 - image_api - INFO - services:51 - 开始调用模型：路径=img_4b3ecfb004c9.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 11:55:29,108 - image_api - INFO - services:51 - 任务查询成功（等待中）：task_id=bf79cfb7-4ce5-42df-b32c-3df65f95e8b8
+2025-10-13 11:55:31,121 - image_api - INFO - services:51 - 任务查询成功（等待中）：task_id=bf79cfb7-4ce5-42df-b32c-3df65f95e8b8
+2025-10-13 11:55:33,136 - image_api - INFO - services:51 - 任务查询成功（等待中）：task_id=bf79cfb7-4ce5-42df-b32c-3df65f95e8b8
+2025-10-13 11:55:34,430 - image_api - INFO - services:51 - 模型调用成功：Token消耗=544 | 描述长度=740字
+2025-10-13 11:55:34,458 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-13 11:55:34,462 - image_api - INFO - services:51 - 异步任务执行成功：task_id=bf79cfb7-4ce5-42df-b32c-3df65f95e8b8，file_id=img_4b3ecfb004c9
+2025-10-13 11:55:34,462 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-13 11:55:35,148 - image_api - INFO - services:51 - 任务查询成功（已完成）：task_id=bf79cfb7-4ce5-42df-b32c-3df65f95e8b8 | file_id=img_4b3ecfb004c9
+2025-10-13 11:55:35,175 - image_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-13 11:55:35,184 - image_api - INFO - services:51 - 查询成功：file_id=img_4b3ecfb004c9
+2025-10-13 11:55:35,185 - image_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-13 13:59:34,381 - image_api - INFO - services:52 - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-13 14:02:27,013 - image_api - INFO - services:52 - 开始执行异步任务：task_id=edb7ccbd-943d-4d89-9709-813d4dd4219c，file_id=img_d8e437d94809
+2025-10-13 14:03:35,008 - image_api - INFO - services:52 - 图片保存成功：file_id=img_da93d8b2344c | 本地路径=D:\module-10-image-port\uploads\img_da93d8b2344c.jpg | 访问URL=http://127.0.0.1:8000/static/images/img_da93d8b2344c.jpg
+2025-10-13 14:03:35,023 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:03:35,026 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:03:35,040 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:03:35,046 - image_api - INFO - services:52 - 查询成功：file_id=img_da93d8b2344c
+2025-10-13 14:03:35,046 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:03:35,050 - image_api - INFO - services:52 - 开始同步处理图片：file_id=img_da93d8b2344c | 本地路径=D:\module-10-image-port\uploads\img_da93d8b2344c.jpg
+2025-10-13 14:03:35,050 - image_api - INFO - services:52 - 开始调用模型：路径=img_da93d8b2344c.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 14:03:48,310 - image_api - INFO - services:52 - 开始执行异步任务：task_id=86e82b42-0779-48e9-aac3-a5ba6e187935，file_id=img_d8e437d94809
+2025-10-13 14:03:48,554 - image_api - INFO - services:52 - 模型调用成功：Token消耗=426 | 描述长度=552字
+2025-10-13 14:03:48,558 - image_api - INFO - services:52 - 同步处理完成：file_id=img_da93d8b2344c | Token消耗=426
+2025-10-13 14:03:48,578 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:03:48,583 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:03:48,682 - image_api - INFO - services:52 - 异步任务提交成功：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943 | file_id=img_da93d8b2344c
+2025-10-13 14:03:48,684 - image_api - INFO - services:52 - 开始执行异步任务：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943，file_id=img_da93d8b2344c
+2025-10-13 14:03:48,684 - image_api - INFO - services:52 - 开始调用模型：路径=img_da93d8b2344c.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 14:03:48,689 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:03:50,699 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:03:52,710 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:03:54,731 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:03:56,737 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:03:58,748 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:04:00,759 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:04:02,771 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:04:04,781 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:04:06,790 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:04:08,795 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:04:10,801 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:04:12,806 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:04:14,811 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943
+2025-10-13 14:04:15,009 - image_api - INFO - services:52 - 模型调用成功：Token消耗=756 | 描述长度=1136字
+2025-10-13 14:04:15,023 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:04:15,026 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:04:15,026 - image_api - INFO - services:52 - 异步任务执行成功：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943，file_id=img_da93d8b2344c
+2025-10-13 14:04:16,821 - image_api - INFO - services:52 - 任务查询成功（已完成）：task_id=53743678-9a37-426b-8ad3-06f2ff9b6943 | file_id=img_da93d8b2344c
+2025-10-13 14:37:40,965 - image_api - INFO - services:52 - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-13 14:37:53,880 - image_api - INFO - services:52 - 图片保存成功：file_id=img_241bbdceff5a | 本地路径=D:\module-10-image-port\uploads\img_241bbdceff5a.jpg | 访问URL=http://127.0.0.1:8000/static/images/img_241bbdceff5a.jpg
+2025-10-13 14:37:53,897 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:37:53,901 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:37:53,916 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:37:53,922 - image_api - INFO - services:52 - 查询成功：file_id=img_241bbdceff5a
+2025-10-13 14:37:53,922 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:37:53,941 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:37:53,946 - image_api - INFO - services:52 - 查询成功：file_id=img_241bbdceff5a
+2025-10-13 14:37:53,947 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:37:53,947 - image_api - INFO - services:52 - 开始同步处理图片：file_id=img_241bbdceff5a | 本地路径=D:\module-10-image-port\uploads\img_241bbdceff5a.jpg
+2025-10-13 14:37:53,947 - image_api - INFO - services:52 - 开始调用模型：路径=img_241bbdceff5a.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 14:38:00,656 - image_api - INFO - services:52 - 模型调用成功：Token消耗=615 | 描述长度=894字
+2025-10-13 14:38:00,659 - image_api - INFO - services:52 - 同步处理完成：file_id=img_241bbdceff5a | Token消耗=615
+2025-10-13 14:38:00,677 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:38:00,682 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:38:00,707 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:38:00,713 - image_api - INFO - services:52 - 查询成功：file_id=img_241bbdceff5a
+2025-10-13 14:38:00,714 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:38:00,810 - image_api - INFO - services:52 - 异步任务提交成功：task_id=c478c399-f63f-4282-a9f7-0044e61ae280 | file_id=img_241bbdceff5a
+2025-10-13 14:38:00,813 - image_api - INFO - services:52 - 开始执行异步任务：task_id=c478c399-f63f-4282-a9f7-0044e61ae280，file_id=img_241bbdceff5a
+2025-10-13 14:38:00,814 - image_api - INFO - services:52 - 开始调用模型：路径=img_241bbdceff5a.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 14:38:00,819 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=c478c399-f63f-4282-a9f7-0044e61ae280
+2025-10-13 14:38:02,828 - image_api - INFO - services:52 - 任务查询成功（等待中）：task_id=c478c399-f63f-4282-a9f7-0044e61ae280
+2025-10-13 14:38:03,906 - image_api - INFO - services:52 - 模型调用成功：Token消耗=427 | 描述长度=545字
+2025-10-13 14:38:03,923 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:38:03,927 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:38:03,927 - image_api - INFO - services:52 - 异步任务执行成功：task_id=c478c399-f63f-4282-a9f7-0044e61ae280，file_id=img_241bbdceff5a
+2025-10-13 14:38:04,832 - image_api - INFO - services:52 - 任务查询成功（已完成）：task_id=c478c399-f63f-4282-a9f7-0044e61ae280 | file_id=img_241bbdceff5a
+2025-10-13 14:41:51,166 - image_api - INFO - services:52 - 图片保存成功：file_id=img_13adfe60f304 | 本地路径=D:\module-10-image-port\uploads\img_13adfe60f304.jpg | 访问URL=http://127.0.0.1:8000/static/images/img_13adfe60f304.jpg
+2025-10-13 14:41:51,179 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:41:51,182 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:42:00,805 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:42:00,811 - image_api - INFO - services:52 - 查询成功：file_id=img_13adfe60f304
+2025-10-13 14:42:00,811 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:42:00,811 - image_api - INFO - services:52 - 开始同步处理图片：file_id=img_13adfe60f304 | 本地路径=D:\module-10-image-port\uploads\img_13adfe60f304.jpg
+2025-10-13 14:42:00,811 - image_api - INFO - services:52 - 开始调用模型：路径=img_13adfe60f304.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 14:42:10,546 - image_api - INFO - services:52 - 模型调用成功：Token消耗=3452 | 描述长度=1151字
+2025-10-13 14:42:10,549 - image_api - INFO - services:52 - 同步处理完成：file_id=img_13adfe60f304 | Token消耗=3452
+2025-10-13 14:42:10,566 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:42:10,571 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:43:46,311 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:43:46,318 - image_api - INFO - services:52 - 查询成功：file_id=img_13adfe60f304
+2025-10-13 14:43:46,319 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:43:46,321 - image_api - INFO - services:52 - 异步任务提交成功：task_id=4fe8b754-e4ce-4f6f-ab8b-3b4d3ab1d23b | file_id=img_13adfe60f304
+2025-10-13 14:43:46,326 - image_api - INFO - services:52 - 开始执行异步任务：task_id=4fe8b754-e4ce-4f6f-ab8b-3b4d3ab1d23b，file_id=img_13adfe60f304
+2025-10-13 14:43:46,327 - image_api - INFO - services:52 - 开始调用模型：路径=img_13adfe60f304.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 14:43:53,704 - image_api - INFO - services:52 - 模型调用成功：Token消耗=3323 | 描述长度=896字
+2025-10-13 14:43:53,717 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:43:53,722 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:43:53,722 - image_api - INFO - services:52 - 异步任务执行成功：task_id=4fe8b754-e4ce-4f6f-ab8b-3b4d3ab1d23b，file_id=img_13adfe60f304
+2025-10-13 14:43:56,193 - image_api - INFO - services:52 - 任务查询成功（已完成）：task_id=4fe8b754-e4ce-4f6f-ab8b-3b4d3ab1d23b | file_id=img_13adfe60f304
+2025-10-13 14:46:03,258 - image_api - INFO - services:52 - 图片保存成功：file_id=img_1f5444139629 | 本地路径=D:\module-10-image-port\uploads\img_1f5444139629.jpg | 访问URL=http://127.0.0.1:8000/static/images/img_1f5444139629.jpg
+2025-10-13 14:46:03,269 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:46:03,272 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:46:28,113 - image_api - INFO - services:52 - ✅ 服务启动成功！地址：http://127.0.0.1:8000
+2025-10-13 14:46:39,722 - image_api - INFO - services:52 - 图片保存成功：file_id=img_739f7db6f8c3 | 本地路径=D:\module-10-image-port\uploads\img_739f7db6f8c3.png | 访问URL=http://127.0.0.1:8000/static/images/img_739f7db6f8c3.png
+2025-10-13 14:46:39,744 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:46:39,750 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:46:50,065 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:46:50,072 - image_api - INFO - services:52 - 查询成功：file_id=img_739f7db6f8c3
+2025-10-13 14:46:50,074 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:46:50,074 - image_api - INFO - services:52 - 开始同步处理图片：file_id=img_739f7db6f8c3 | 本地路径=D:\module-10-image-port\uploads\img_739f7db6f8c3.png
+2025-10-13 14:46:50,074 - image_api - INFO - services:52 - 开始调用模型：路径=img_739f7db6f8c3.png | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 14:46:57,869 - image_api - INFO - services:52 - 模型调用成功：Token消耗=1827 | 描述长度=1551字
+2025-10-13 14:46:57,873 - image_api - INFO - services:52 - 同步处理完成：file_id=img_739f7db6f8c3 | Token消耗=1827
+2025-10-13 14:46:57,893 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:46:57,900 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:47:16,739 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:47:16,745 - image_api - INFO - services:52 - 查询成功：file_id=img_739f7db6f8c3
+2025-10-13 14:47:16,746 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:47:16,842 - image_api - INFO - services:52 - 异步任务提交成功：task_id=88ded66f-c92b-4103-89ed-0bf0c3c191fd | file_id=img_739f7db6f8c3
+2025-10-13 14:47:16,851 - image_api - INFO - services:52 - 开始执行异步任务：task_id=88ded66f-c92b-4103-89ed-0bf0c3c191fd，file_id=img_739f7db6f8c3
+2025-10-13 14:47:16,852 - image_api - INFO - services:52 - 开始调用模型：路径=img_739f7db6f8c3.png | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 14:47:25,830 - image_api - INFO - services:52 - 模型调用成功：Token消耗=2068 | 描述长度=1900字
+2025-10-13 14:47:25,841 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 14:47:25,846 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 14:47:25,846 - image_api - INFO - services:52 - 异步任务执行成功：task_id=88ded66f-c92b-4103-89ed-0bf0c3c191fd，file_id=img_739f7db6f8c3
+2025-10-13 14:47:28,958 - image_api - INFO - services:52 - 任务查询成功（已完成）：task_id=88ded66f-c92b-4103-89ed-0bf0c3c191fd | file_id=img_739f7db6f8c3
+2025-10-13 15:10:13,465 - image_api - INFO - services:52 - ✅ 服务启动成功！地址：http://0.0.0.0:8000
+2025-10-13 15:15:51,347 - image_api - INFO - services:52 - ✅ 服务启动成功！地址：http://0.0.0.0:8000
+2025-10-13 15:16:11,484 - image_api - INFO - services:52 - 图片保存成功：file_id=img_6d5cc8087976 | 本地路径=D:\module-10-image-port\uploads\img_6d5cc8087976.jpg | 访问URL=http://0.0.0.0:8000/static/images/img_6d5cc8087976.jpg
+2025-10-13 15:16:11,524 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 15:16:11,528 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 15:18:47,326 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 15:18:47,333 - image_api - INFO - services:52 - 查询成功：file_id=img_6d5cc8087976
+2025-10-13 15:18:47,335 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
+2025-10-13 15:18:47,335 - image_api - INFO - services:52 - 开始同步处理图片：file_id=img_6d5cc8087976 | 本地路径=D:\module-10-image-port\uploads\img_6d5cc8087976.jpg
+2025-10-13 15:18:47,336 - image_api - INFO - services:52 - 开始调用模型：路径=img_6d5cc8087976.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-13 15:18:52,554 - image_api - INFO - services:52 - 模型调用成功：Token消耗=1967 | 描述长度=553字
+2025-10-13 15:18:52,557 - image_api - INFO - services:52 - 同步处理完成：file_id=img_6d5cc8087976 | Token消耗=1967
+2025-10-13 15:18:52,575 - image_api - INFO - services:52 - ✅ 数据库连接成功
+2025-10-13 15:18:52,581 - image_api - INFO - services:52 - 🔌 数据库连接已关闭
