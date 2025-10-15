@@ -151,3 +151,314 @@
 2025-10-14 14:01:52,332 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
 2025-10-14 14:01:52,332 - media_api - INFO - services:51 - 异步任务执行成功：task_id=1bd7a81a-56a0-4899-b1ff-06b0830935db，file_id=img_5fe7c71d2b3b
 2025-10-14 14:01:55,378 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=1bd7a81a-56a0-4899-b1ff-06b0830935db | file_id=img_5fe7c71d2b3b
+2025-10-14 14:10:29,422 - media_api - INFO - services:51 - ✅ 服务启动成功！地址：http://0.0.0.0:8000
+2025-10-14 14:11:38,724 - media_api - INFO - services:51 - 图片保存成功：file_id=img_67b7becba6d3 | 本地路径=D:\module-10-image-port\uploads\img_67b7becba6d3.jpg | 访问URL=http://0.0.0.0:8000/static/images/img_67b7becba6d3.jpg
+2025-10-14 14:11:38,751 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:11:38,801 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:11:45,639 - media_api - INFO - services:51 - 图片保存成功：file_id=img_6f9522694afe | 本地路径=D:\module-10-image-port\uploads\img_6f9522694afe.mp3 | 访问URL=http://0.0.0.0:8000/static/images/img_6f9522694afe.mp3
+2025-10-14 14:11:45,653 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:11:45,658 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:11:51,899 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:11:51,953 - media_api - INFO - services:51 - 查询成功：file_id=img_6f9522694afe
+2025-10-14 14:11:51,953 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:11:52,051 - media_api - INFO - services:51 - 异步任务提交成功：task_id=e62210f8-0729-4ad1-be80-ee2af02b01ef | file_id=img_6f9522694afe
+2025-10-14 14:11:52,053 - media_api - INFO - services:51 - 开始执行异步任务：task_id=e62210f8-0729-4ad1-be80-ee2af02b01ef，file_id=img_6f9522694afe
+2025-10-14 14:11:52,054 - media_api - INFO - services:51 - 开始调用模型：路径=img_6f9522694afe.mp3 | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=audio
+2025-10-14 14:11:53,558 - media_api - INFO - services:51 - 模型调用成功：Token消耗=362 | 描述长度=74字
+2025-10-14 14:11:53,575 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:11:53,580 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:11:53,580 - media_api - INFO - services:51 - 异步任务执行成功：task_id=e62210f8-0729-4ad1-be80-ee2af02b01ef，file_id=img_6f9522694afe
+2025-10-14 14:12:01,622 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=e62210f8-0729-4ad1-be80-ee2af02b01ef | file_id=img_6f9522694afe
+2025-10-14 14:12:06,030 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:12:06,037 - media_api - INFO - services:51 - 查询成功：file_id=img_67b7becba6d3
+2025-10-14 14:12:06,039 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:12:42,343 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:12:42,350 - media_api - INFO - services:51 - 查询成功：file_id=img_67b7becba6d3
+2025-10-14 14:12:42,351 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:12:42,351 - media_api - INFO - services:51 - 开始同步处理图片：file_id=img_67b7becba6d3 | 本地路径=D:\module-10-image-port\uploads\img_67b7becba6d3.jpg
+2025-10-14 14:12:42,351 - media_api - INFO - services:51 - 开始调用模型：路径=img_67b7becba6d3.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=image
+2025-10-14 14:12:49,022 - media_api - INFO - services:51 - 模型调用成功：Token消耗=3150 | 描述长度=629字
+2025-10-14 14:12:49,025 - media_api - INFO - services:51 - 同步处理完成：file_id=img_67b7becba6d3 | Token消耗=3150
+2025-10-14 14:12:49,037 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:12:49,042 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:13:37,556 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:13:37,562 - media_api - INFO - services:51 - 查询成功：file_id=img_67b7becba6d3
+2025-10-14 14:13:37,563 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:13:37,566 - media_api - INFO - services:51 - 异步任务提交成功：task_id=fafa2b46-1144-4c30-80bf-1472eaeb9ffa | file_id=img_67b7becba6d3
+2025-10-14 14:13:37,572 - media_api - INFO - services:51 - 开始执行异步任务：task_id=fafa2b46-1144-4c30-80bf-1472eaeb9ffa，file_id=img_67b7becba6d3
+2025-10-14 14:13:37,572 - media_api - INFO - services:51 - 开始调用模型：路径=img_67b7becba6d3.jpg | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=image
+2025-10-14 14:13:46,660 - media_api - INFO - services:51 - 模型调用成功：Token消耗=3436 | 描述长度=1103字
+2025-10-14 14:13:46,676 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:13:46,681 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:13:46,682 - media_api - INFO - services:51 - 异步任务执行成功：task_id=fafa2b46-1144-4c30-80bf-1472eaeb9ffa，file_id=img_67b7becba6d3
+2025-10-14 14:13:50,147 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=fafa2b46-1144-4c30-80bf-1472eaeb9ffa | file_id=img_67b7becba6d3
+2025-10-14 14:15:54,311 - media_api - INFO - services:51 - ✅ 服务启动成功！地址：http://0.0.0.0:8000
+2025-10-14 14:16:16,341 - media_api - INFO - services:51 - 图片保存成功：file_id=img_5bb3ec8e4acd | 本地路径=D:\module-10-image-port\uploads\img_5bb3ec8e4acd.png | 访问URL=http://0.0.0.0:8000/static/images/img_5bb3ec8e4acd.png
+2025-10-14 14:16:16,359 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:16:16,364 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:16:17,811 - media_api - INFO - services:51 - 图片保存成功：file_id=img_106bf1af3651 | 本地路径=D:\module-10-image-port\uploads\img_106bf1af3651.mp3 | 访问URL=http://0.0.0.0:8000/static/images/img_106bf1af3651.mp3
+2025-10-14 14:16:17,823 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:16:17,828 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:16:30,242 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:16:30,249 - media_api - INFO - services:51 - 查询成功：file_id=img_5bb3ec8e4acd
+2025-10-14 14:16:30,250 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:16:30,545 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:16:30,556 - media_api - INFO - services:51 - 查询成功：file_id=img_106bf1af3651
+2025-10-14 14:16:30,558 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:16:30,703 - media_api - INFO - services:51 - 异步任务提交成功：task_id=c446a16a-4ee5-4632-a140-416b3f9becde | file_id=img_106bf1af3651
+2025-10-14 14:16:30,712 - media_api - INFO - services:51 - 开始执行异步任务：task_id=c446a16a-4ee5-4632-a140-416b3f9becde，file_id=img_106bf1af3651
+2025-10-14 14:16:30,713 - media_api - INFO - services:51 - 开始调用模型：路径=img_106bf1af3651.mp3 | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=audio
+2025-10-14 14:16:31,543 - media_api - INFO - services:51 - 模型调用成功：Token消耗=62 | 描述长度=12字
+2025-10-14 14:16:31,569 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:16:31,573 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:16:31,573 - media_api - INFO - services:51 - 异步任务执行成功：task_id=c446a16a-4ee5-4632-a140-416b3f9becde，file_id=img_106bf1af3651
+2025-10-14 14:16:40,108 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=c446a16a-4ee5-4632-a140-416b3f9becde | file_id=img_106bf1af3651
+2025-10-14 14:19:31,390 - media_api - INFO - services:51 - 图片保存成功：file_id=img_578a4f6248ea | 本地路径=D:\module-10-image-port\uploads\img_578a4f6248ea.wav | 访问URL=http://0.0.0.0:8000/static/images/img_578a4f6248ea.wav
+2025-10-14 14:19:31,406 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:19:31,410 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:19:39,371 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:19:39,379 - media_api - INFO - services:51 - 查询成功：file_id=img_5bb3ec8e4acd
+2025-10-14 14:19:39,381 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:19:39,381 - media_api - INFO - services:51 - 开始同步处理图片：file_id=img_5bb3ec8e4acd | 本地路径=D:\module-10-image-port\uploads\img_5bb3ec8e4acd.png
+2025-10-14 14:19:39,382 - media_api - INFO - services:51 - 开始调用模型：路径=img_5bb3ec8e4acd.png | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=image
+2025-10-14 14:19:50,202 - media_api - INFO - services:51 - 模型调用成功：Token消耗=3067 | 描述长度=1527字
+2025-10-14 14:19:50,207 - media_api - INFO - services:51 - 同步处理完成：file_id=img_5bb3ec8e4acd | Token消耗=3067
+2025-10-14 14:19:50,224 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:19:50,230 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:19:50,252 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:19:50,258 - media_api - INFO - services:51 - 查询成功：file_id=img_578a4f6248ea
+2025-10-14 14:19:50,258 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:19:50,261 - media_api - INFO - services:51 - 异步任务提交成功：task_id=8cc073e1-ba5f-4f05-b3d4-862c15394cea | file_id=img_578a4f6248ea
+2025-10-14 14:19:50,263 - media_api - INFO - services:51 - 开始执行异步任务：task_id=8cc073e1-ba5f-4f05-b3d4-862c15394cea，file_id=img_578a4f6248ea
+2025-10-14 14:19:50,264 - media_api - INFO - services:51 - 开始调用模型：路径=img_578a4f6248ea.wav | 模型=Qwen/Qwen3-Omni-30B-A3B-Instruct | 类型=audio
+2025-10-14 14:19:51,269 - media_api - INFO - services:51 - 模型调用成功：Token消耗=333 | 描述长度=75字
+2025-10-14 14:19:51,283 - media_api - INFO - services:51 - ✅ 数据库连接成功
+2025-10-14 14:19:51,287 - media_api - INFO - services:51 - 🔌 数据库连接已关闭
+2025-10-14 14:19:51,288 - media_api - INFO - services:51 - 异步任务执行成功：task_id=8cc073e1-ba5f-4f05-b3d4-862c15394cea，file_id=img_578a4f6248ea
+2025-10-14 14:20:01,672 - media_api - INFO - services:51 - 任务查询成功（已完成）：task_id=8cc073e1-ba5f-4f05-b3d4-862c15394cea | file_id=img_578a4f6248ea
+2025-10-14 14:53:17,398 - media_api - INFO - services:42 - app started: http://127.0.0.1:8000
+2025-10-14 14:53:17,398 - media_api - INFO - services:42 - app started: http://127.0.0.1:8000
+2025-10-14 15:00:46,169 - media_api - INFO - services:42 - media saved: file_id=media_e0e0498b9885 | path=D:\module-10-image-port\uploads\media_e0e0498b9885.jpg | url=http://127.0.0.1:8000/static/images/media_e0e0498b9885.jpg
+2025-10-14 15:00:46,169 - media_api - INFO - services:42 - media saved: file_id=media_e0e0498b9885 | path=D:\module-10-image-port\uploads\media_e0e0498b9885.jpg | url=http://127.0.0.1:8000/static/images/media_e0e0498b9885.jpg
+2025-10-14 15:00:46,189 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:00:46,189 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:00:46,193 - media_api - INFO - services:42 - media inserted: file_id=media_e0e0498b9885
+2025-10-14 15:00:46,193 - media_api - INFO - services:42 - media inserted: file_id=media_e0e0498b9885
+2025-10-14 15:00:46,193 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:00:46,193 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:01:58,115 - media_api - INFO - services:42 - media saved: file_id=media_4a997e395e31 | path=D:\module-10-image-port\uploads\media_4a997e395e31.png | url=http://127.0.0.1:8000/static/images/media_4a997e395e31.png
+2025-10-14 15:01:58,115 - media_api - INFO - services:42 - media saved: file_id=media_4a997e395e31 | path=D:\module-10-image-port\uploads\media_4a997e395e31.png | url=http://127.0.0.1:8000/static/images/media_4a997e395e31.png
+2025-10-14 15:01:58,130 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:01:58,130 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:01:58,132 - media_api - INFO - services:42 - media inserted: file_id=media_4a997e395e31
+2025-10-14 15:01:58,132 - media_api - INFO - services:42 - media inserted: file_id=media_4a997e395e31
+2025-10-14 15:01:58,133 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:01:58,133 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:02:13,666 - media_api - INFO - services:42 - media saved: file_id=media_333f9503eec1 | path=D:\module-10-image-port\uploads\media_333f9503eec1.jpg | url=http://127.0.0.1:8000/static/images/media_333f9503eec1.jpg
+2025-10-14 15:02:13,666 - media_api - INFO - services:42 - media saved: file_id=media_333f9503eec1 | path=D:\module-10-image-port\uploads\media_333f9503eec1.jpg | url=http://127.0.0.1:8000/static/images/media_333f9503eec1.jpg
+2025-10-14 15:02:13,681 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:02:13,681 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:02:13,684 - media_api - INFO - services:42 - media inserted: file_id=media_333f9503eec1
+2025-10-14 15:02:13,684 - media_api - INFO - services:42 - media inserted: file_id=media_333f9503eec1
+2025-10-14 15:02:13,684 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:02:13,684 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:02:41,835 - media_api - INFO - services:42 - media saved: file_id=media_3a510bb0db10 | path=D:\module-10-image-port\uploads\media_3a510bb0db10.jpg | url=http://127.0.0.1:8000/static/images/media_3a510bb0db10.jpg
+2025-10-14 15:02:41,835 - media_api - INFO - services:42 - media saved: file_id=media_3a510bb0db10 | path=D:\module-10-image-port\uploads\media_3a510bb0db10.jpg | url=http://127.0.0.1:8000/static/images/media_3a510bb0db10.jpg
+2025-10-14 15:02:41,847 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:02:41,847 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:02:41,851 - media_api - INFO - services:42 - media inserted: file_id=media_3a510bb0db10
+2025-10-14 15:02:41,851 - media_api - INFO - services:42 - media inserted: file_id=media_3a510bb0db10
+2025-10-14 15:02:41,851 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:02:41,851 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:04:24,051 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:04:24,051 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:04:24,058 - media_api - INFO - services:42 - media query: file_id=media_3a510bb0db10,media_333f9503eec1,media_e0e0498b9885,media_4a997e395e31 | exists=False
+2025-10-14 15:04:24,058 - media_api - INFO - services:42 - media query: file_id=media_3a510bb0db10,media_333f9503eec1,media_e0e0498b9885,media_4a997e395e31 | exists=False
+2025-10-14 15:04:24,059 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:04:24,059 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:05:07,791 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:05:07,791 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:05:07,797 - media_api - INFO - services:42 - media query: file_id=media_3a510bb0db10,media_333f9503eec1,media_e0e0498b9885,media_4a997e395e31 | exists=False
+2025-10-14 15:05:07,797 - media_api - INFO - services:42 - media query: file_id=media_3a510bb0db10,media_333f9503eec1,media_e0e0498b9885,media_4a997e395e31 | exists=False
+2025-10-14 15:05:07,797 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:05:07,797 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:06:06,281 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:06:06,281 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:06:06,286 - media_api - INFO - services:42 - media query: file_id=[media_4a997e395e31,media_e0e0498b9885,media_3a510bb0db10,media_333f9503eec1] | exists=False
+2025-10-14 15:06:06,286 - media_api - INFO - services:42 - media query: file_id=[media_4a997e395e31,media_e0e0498b9885,media_3a510bb0db10,media_333f9503eec1] | exists=False
+2025-10-14 15:06:06,286 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:06:06,286 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:06:15,479 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:06:15,479 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:06:15,485 - media_api - INFO - services:42 - media query: file_id=[media_4a997e395e31,media_e0e0498b9885,media_3a510bb0db10,media_333f9503eec1] | exists=False
+2025-10-14 15:06:15,485 - media_api - INFO - services:42 - media query: file_id=[media_4a997e395e31,media_e0e0498b9885,media_3a510bb0db10,media_333f9503eec1] | exists=False
+2025-10-14 15:06:15,485 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:06:15,485 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:06:16,522 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:06:16,522 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:06:16,528 - media_api - INFO - services:42 - media query: file_id=[media_4a997e395e31,media_e0e0498b9885,media_3a510bb0db10,media_333f9503eec1] | exists=False
+2025-10-14 15:06:16,528 - media_api - INFO - services:42 - media query: file_id=[media_4a997e395e31,media_e0e0498b9885,media_3a510bb0db10,media_333f9503eec1] | exists=False
+2025-10-14 15:06:16,528 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:06:16,528 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:06:17,287 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:06:17,287 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:06:17,293 - media_api - INFO - services:42 - media query: file_id=[media_4a997e395e31,media_e0e0498b9885,media_3a510bb0db10,media_333f9503eec1] | exists=False
+2025-10-14 15:06:17,293 - media_api - INFO - services:42 - media query: file_id=[media_4a997e395e31,media_e0e0498b9885,media_3a510bb0db10,media_333f9503eec1] | exists=False
+2025-10-14 15:06:17,294 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:06:17,294 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:12:31,852 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:12:31,852 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:12:31,859 - media_api - INFO - services:42 - media query: file_id=media_e0e0498b9885,media_4a997e395e31 | exists=False
+2025-10-14 15:12:31,859 - media_api - INFO - services:42 - media query: file_id=media_e0e0498b9885,media_4a997e395e31 | exists=False
+2025-10-14 15:12:31,859 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:12:31,859 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:13:56,083 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:13:56,083 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:13:56,089 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885,file_ids=media_4a997e395e31 | exists=False
+2025-10-14 15:13:56,089 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885,file_ids=media_4a997e395e31 | exists=False
+2025-10-14 15:13:56,090 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:13:56,090 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:14:01,522 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:14:01,522 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:14:01,527 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885,file_ids=media_4a997e395e31 | exists=False
+2025-10-14 15:14:01,527 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885,file_ids=media_4a997e395e31 | exists=False
+2025-10-14 15:14:01,527 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:14:01,527 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:14:01,762 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:14:01,762 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:14:01,768 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885,file_ids=media_4a997e395e31 | exists=False
+2025-10-14 15:14:01,768 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885,file_ids=media_4a997e395e31 | exists=False
+2025-10-14 15:14:01,769 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:14:01,769 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:14:01,921 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:14:01,921 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:14:01,926 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885,file_ids=media_4a997e395e31 | exists=False
+2025-10-14 15:14:01,926 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885,file_ids=media_4a997e395e31 | exists=False
+2025-10-14 15:14:01,927 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:14:01,927 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:14:02,352 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:14:02,352 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:14:02,358 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885,file_ids=media_4a997e395e31 | exists=False
+2025-10-14 15:14:02,358 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885,file_ids=media_4a997e395e31 | exists=False
+2025-10-14 15:14:02,358 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:14:02,358 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:01,823 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:01,823 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:01,830 - media_api - INFO - services:42 - media query: file_id=file_ids:media_e0e0498b9885,file_ids:media_4a997e395e31 | exists=False
+2025-10-14 15:17:01,830 - media_api - INFO - services:42 - media query: file_id=file_ids:media_e0e0498b9885,file_ids:media_4a997e395e31 | exists=False
+2025-10-14 15:17:01,830 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:01,830 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:06,480 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:06,480 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:06,487 - media_api - INFO - services:42 - media query: file_id=file_ids:media_e0e0498b9885,file_ids:media_4a997e395e31 | exists=False
+2025-10-14 15:17:06,487 - media_api - INFO - services:42 - media query: file_id=file_ids:media_e0e0498b9885,file_ids:media_4a997e395e31 | exists=False
+2025-10-14 15:17:06,488 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:06,488 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:07,275 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:07,275 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:07,281 - media_api - INFO - services:42 - media query: file_id=file_ids:media_e0e0498b9885,file_ids:media_4a997e395e31 | exists=False
+2025-10-14 15:17:07,281 - media_api - INFO - services:42 - media query: file_id=file_ids:media_e0e0498b9885,file_ids:media_4a997e395e31 | exists=False
+2025-10-14 15:17:07,282 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:07,282 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:11,499 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:11,499 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:11,506 - media_api - INFO - services:42 - media query: file_id=file_ids:media_e0e0498b9885 | exists=False
+2025-10-14 15:17:11,506 - media_api - INFO - services:42 - media query: file_id=file_ids:media_e0e0498b9885 | exists=False
+2025-10-14 15:17:11,507 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:11,507 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:21,191 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:21,191 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:21,198 - media_api - INFO - services:42 - media query: file_id=media_e0e0498b9885 | exists=True
+2025-10-14 15:17:21,198 - media_api - INFO - services:42 - media query: file_id=media_e0e0498b9885 | exists=True
+2025-10-14 15:17:21,204 - media_api - INFO - services:42 - media query: file_id=media_e0e0498b9885 | exists=True
+2025-10-14 15:17:21,204 - media_api - INFO - services:42 - media query: file_id=media_e0e0498b9885 | exists=True
+2025-10-14 15:17:21,205 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:21,205 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:21,288 - media_api - INFO - services:42 - task started: task_id=ae817caf-2e48-4803-a432-f07ba7c9ad1e | file_id=media_e0e0498b9885
+2025-10-14 15:17:21,304 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:21,311 - media_api - INFO - services:42 - media query: file_id=media_e0e0498b9885 | exists=True
+2025-10-14 15:17:21,311 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:21,311 - media_api - INFO - services:42 - processing media: media_e0e0498b9885.jpg | type: image | model: Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-14 15:17:26,058 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:17:26,062 - media_api - INFO - services:42 - media updated: file_id=media_e0e0498b9885
+2025-10-14 15:17:26,062 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:17:26,062 - media_api - INFO - services:42 - task completed: task_id=ae817caf-2e48-4803-a432-f07ba7c9ad1e | file_id=media_e0e0498b9885
+2025-10-14 15:18:32,235 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:18:32,235 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:18:32,241 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885&file_ids=media_4a997e395e31&file_ids=media_333f9503eec1&file_ids=media_3a510bb0db10&user_id=test_user_001 | exists=False
+2025-10-14 15:18:32,241 - media_api - INFO - services:42 - media query: file_id=file_ids=media_e0e0498b9885&file_ids=media_4a997e395e31&file_ids=media_333f9503eec1&file_ids=media_3a510bb0db10&user_id=test_user_001 | exists=False
+2025-10-14 15:18:32,242 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:18:32,242 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:19:23,792 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:19:23,792 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:19:23,799 - media_api - INFO - services:42 - media query: file_id=curl -X 'POST' \   'http://127.0.0.1:8000/api/v1/media/process-async' \   -H 'accept: application/json' \   -H 'Content-Type: application/x-www-form-urlencoded' \   -d 'file_ids=media_e0e0498b9885&file_ids=media_4a997e395e31&file_ids=media_333f9503eec1&file_ids=media_3a510bb0db10&user_id=test_user_001' | exists=False
+2025-10-14 15:19:23,799 - media_api - INFO - services:42 - media query: file_id=curl -X 'POST' \   'http://127.0.0.1:8000/api/v1/media/process-async' \   -H 'accept: application/json' \   -H 'Content-Type: application/x-www-form-urlencoded' \   -d 'file_ids=media_e0e0498b9885&file_ids=media_4a997e395e31&file_ids=media_333f9503eec1&file_ids=media_3a510bb0db10&user_id=test_user_001' | exists=False
+2025-10-14 15:19:23,799 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:19:23,799 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:24:15,697 - media_api - INFO - services:42 - app started: http://127.0.0.1:8000
+2025-10-14 15:24:15,697 - media_api - INFO - services:42 - app started: http://127.0.0.1:8000
+2025-10-14 15:24:39,271 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:24:39,271 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:24:39,275 - media_api - INFO - services:42 - media inserted: file_id=media_58c6d6714fd1
+2025-10-14 15:24:39,275 - media_api - INFO - services:42 - media inserted: file_id=media_58c6d6714fd1
+2025-10-14 15:24:39,275 - media_api - INFO - services:42 - media saved: file_id=media_58c6d6714fd1 | path=D:\module-10-image-port\uploads\media_58c6d6714fd1.jpg
+2025-10-14 15:24:39,275 - media_api - INFO - services:42 - media saved: file_id=media_58c6d6714fd1 | path=D:\module-10-image-port\uploads\media_58c6d6714fd1.jpg
+2025-10-14 15:24:39,278 - media_api - INFO - services:42 - media inserted: file_id=media_fdac4e9cc4b7
+2025-10-14 15:24:39,278 - media_api - INFO - services:42 - media inserted: file_id=media_fdac4e9cc4b7
+2025-10-14 15:24:39,278 - media_api - INFO - services:42 - media saved: file_id=media_fdac4e9cc4b7 | path=D:\module-10-image-port\uploads\media_fdac4e9cc4b7.jpg
+2025-10-14 15:24:39,278 - media_api - INFO - services:42 - media saved: file_id=media_fdac4e9cc4b7 | path=D:\module-10-image-port\uploads\media_fdac4e9cc4b7.jpg
+2025-10-14 15:24:39,278 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:24:39,278 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:25:11,819 - media_api - INFO - services:42 - Received file_ids: ['media_58c6d6714fd1,media_fdac4e9cc4b7'] (count: 1)
+2025-10-14 15:25:11,819 - media_api - INFO - services:42 - Received file_ids: ['media_58c6d6714fd1,media_fdac4e9cc4b7'] (count: 1)
+2025-10-14 15:25:11,839 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:25:11,839 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:25:11,845 - media_api - INFO - services:42 - media query: file_id=media_58c6d6714fd1,media_fdac4e9cc4b7 | exists=False
+2025-10-14 15:25:11,845 - media_api - INFO - services:42 - media query: file_id=media_58c6d6714fd1,media_fdac4e9cc4b7 | exists=False
+2025-10-14 15:25:11,845 - media_api - WARNING - services:52 - Invalid or missing media: media_58c6d6714fd1,media_fdac4e9cc4b7
+2025-10-14 15:25:11,845 - media_api - WARNING - services:52 - Invalid or missing media: media_58c6d6714fd1,media_fdac4e9cc4b7
+2025-10-14 15:25:11,845 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:25:11,845 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:29:34,768 - media_api - INFO - services:42 - app started: http://127.0.0.1:8000
+2025-10-14 15:29:34,768 - media_api - INFO - services:42 - app started: http://127.0.0.1:8000
+2025-10-14 15:29:51,006 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:29:51,006 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:29:51,009 - media_api - INFO - services:42 - media inserted: file_id=media_142ff0d91bfe
+2025-10-14 15:29:51,009 - media_api - INFO - services:42 - media inserted: file_id=media_142ff0d91bfe
+2025-10-14 15:29:51,010 - media_api - INFO - services:42 - media saved: file_id=media_142ff0d91bfe | path=D:\module-10-image-port\uploads\media_142ff0d91bfe.jpg
+2025-10-14 15:29:51,010 - media_api - INFO - services:42 - media saved: file_id=media_142ff0d91bfe | path=D:\module-10-image-port\uploads\media_142ff0d91bfe.jpg
+2025-10-14 15:29:51,012 - media_api - INFO - services:42 - media inserted: file_id=media_ea7ef93b2418
+2025-10-14 15:29:51,012 - media_api - INFO - services:42 - media inserted: file_id=media_ea7ef93b2418
+2025-10-14 15:29:51,012 - media_api - INFO - services:42 - media saved: file_id=media_ea7ef93b2418 | path=D:\module-10-image-port\uploads\media_ea7ef93b2418.jpg
+2025-10-14 15:29:51,012 - media_api - INFO - services:42 - media saved: file_id=media_ea7ef93b2418 | path=D:\module-10-image-port\uploads\media_ea7ef93b2418.jpg
+2025-10-14 15:29:51,013 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:29:51,013 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:30:11,124 - media_api - INFO - services:42 - Received file_ids: ['media_142ff0d91bfe,media_ea7ef93b2418'] (count: 1)
+2025-10-14 15:30:11,124 - media_api - INFO - services:42 - Received file_ids: ['media_142ff0d91bfe,media_ea7ef93b2418'] (count: 1)
+2025-10-14 15:30:11,140 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:30:11,140 - media_api - INFO - services:42 - database connected successfully
+2025-10-14 15:30:11,146 - media_api - INFO - services:42 - media query: file_id=media_142ff0d91bfe,media_ea7ef93b2418 | exists=False
+2025-10-14 15:30:11,146 - media_api - INFO - services:42 - media query: file_id=media_142ff0d91bfe,media_ea7ef93b2418 | exists=False
+2025-10-14 15:30:11,147 - media_api - WARNING - services:52 - Invalid or missing media: media_142ff0d91bfe,media_ea7ef93b2418
+2025-10-14 15:30:11,147 - media_api - WARNING - services:52 - Invalid or missing media: media_142ff0d91bfe,media_ea7ef93b2418
+2025-10-14 15:30:11,147 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:30:11,147 - media_api - INFO - services:42 - database connection closed
+2025-10-14 15:47:57,671 - media_api - INFO - services:38 - service started at http://127.0.0.1:8000
+2025-10-14 15:48:06,127 - media_api - INFO - services:38 - service started at http://127.0.0.1:8000
+2025-10-14 15:59:43,332 - media_api - INFO - services:38 - service started at http://127.0.0.1:8000
+2025-10-14 16:10:11,115 - media_api - INFO - services:38 - service started at http://127.0.0.1:8000
+2025-10-14 16:13:37,704 - media_api - INFO - services:38 - processing image: img_670f40c5f7c7.jpg with Qwen/Qwen3-Omni-30B-A3B-Instruct
+2025-10-14 16:30:24,439 - image_api - INFO - services:43 - service started at http://127.0.0.1:8000
+2025-10-14 16:53:12,973 - image_api - INFO - services:43 - service started at http://127.0.0.1:8000
+2025-10-14 17:24:23,735 - image_api - INFO - services:44 - service started at http://127.0.0.1:8000
+2025-10-14 17:32:30,864 - image_api - INFO - services:44 - service started at http://127.0.0.1:8000
+2025-10-14 17:33:57,492 - image_api - INFO - services:44 - service started at http://127.0.0.1:8000
+2025-10-14 17:39:31,574 - image_api - INFO - services:44 - service started at http://127.0.0.1:8000
+2025-10-14 17:46:07,293 - image_api - INFO - services:45 - service started at http://127.0.0.1:8000
+2025-10-14 17:51:27,898 - image_api - INFO - services:45 - service started at http://127.0.0.1:8000
+2025-10-14 17:57:35,985 - image_api - INFO - services:45 - service started at http://127.0.0.1:8000
+2025-10-14 18:05:20,990 - image_api - INFO - services:45 - service started at http://127.0.0.1:8000
+2025-10-14 18:13:24,333 - image_api - INFO - services:45 - service started at http://127.0.0.1:8000
+2025-10-14 18:14:25,984 - image_api - INFO - services:45 - service started at http://127.0.0.1:8000
+2025-10-14 18:17:13,094 - image_api - INFO - services:45 - service started at http://127.0.0.1:8000
+2025-10-14 18:30:49,156 - image_api - INFO - services:45 - service started at http://127.0.0.1:8000
