@@ -1,7 +1,7 @@
-from fastapi import APIRouter, File, UploadFile, Form, Query
-from typing import List, Dict
+from fastapi import APIRouter, File, UploadFile, Form, Query, Body
+from typing import List
 from .config import settings
-from .function import parse_list_param, upload_multiple_images, process_multiple_async_concurrent, get_batch_image_info, get_multiple_tasks
+from .function import parse_list_param, upload_multiple_images, process_multiple_async_concurrent, get_batch_image_info, get_multiple_tasks, clean_messages
 
 router = APIRouter(prefix=settings.api_v1_prefix)
 
@@ -35,3 +35,9 @@ async def get_multiple_tasks_route(
     """获取多个任务的状态"""
     return await get_multiple_tasks(task_ids)
 
+@router.post("/messages/clean")
+async def clean_messages_route(
+        messages: List[dict] = Body(...)
+):
+    """清洗消息列表"""
+    return await clean_messages(messages)
